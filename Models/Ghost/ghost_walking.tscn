@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bv1vdkbx8obby"]
 
 [ext_resource type="PackedScene" uid="uid://db43sq6x28d6h" path="res://Models/Ghost/NexoITCH.glb" id="1_k4h3h"]
+[ext_resource type="Script" uid="uid://mppbs8hy46un" path="res://Models/Ghost/ghost_walking.gd" id="1_mn8b7"]
 [ext_resource type="Shader" uid="uid://bux7mwo4p6w7k" path="res://BinoRival/rivalry.gdshader" id="2_mn8b7"]
 [ext_resource type="Script" uid="uid://7lberxklnsct" path="res://BinoRival/color_select_advanced.gd" id="3_alqd0"]
 
@@ -13,16 +14,20 @@ shader_parameter/right_color = Color(0.81738985, 0.1031801, 0.32945636, 1)
 [sub_resource type="SphereShape3D" id="SphereShape3D_6ivru"]
 radius = 1.5
 
-[node name="Ghost" type="CharacterBody3D" unique_id=751222499]
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_mn8b7"]
+radius = 20.0
+
+[node name="GhostWalking" type="CharacterBody3D" unique_id=751222499]
 transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0, 0, 0)
+script = ExtResource("1_mn8b7")
 
 [node name="NexoITCH" parent="." unique_id=2127654228 instance=ExtResource("1_k4h3h")]
 
 [node name="Skeleton3D" parent="NexoITCH/char_grp/rig" parent_id_path=PackedInt32Array(2127654228, 1577919322) index="0" unique_id=558243219]
 bones/0/position = Vector3(0.8560016, 6.2034593, -2.0495112)
-bones/0/rotation = Quaternion(0, 0.023496382, 0, 0.9997239)
+bones/0/rotation = Quaternion(0, 0.023496384, 0, 0.999724)
 bones/1/position = Vector3(-0.8397114, 6.0405545, -2.32645)
-bones/1/rotation = Quaternion(0, -0.023496024, 0, 0.9997239)
+bones/1/rotation = Quaternion(0, -0.023496026, 0, 0.999724)
 bones/2/position = Vector3(0.44612628, 1.0647055, -0.635655)
 bones/2/rotation = Quaternion(0.17942545, 0.68395984, 0.6839639, -0.17944054)
 bones/6/rotation = Quaternion(5.088472e-05, 0.95383793, -0.30032176, -0.00012789296)
@@ -47,7 +52,7 @@ bones/34/rotation = Quaternion(0.036211837, 0.7061264, 0.034363594, 0.70632386)
 bones/35/position = Vector3(-2.941116e-06, -2.9643996e-05, 1.9003329e-08)
 bones/35/rotation = Quaternion(2.3259654e-06, 0.7071285, -2.3504704e-06, 0.70708513)
 bones/38/position = Vector3(1.8468461, 4.9508576, -0.25906244)
-bones/38/rotation = Quaternion(0.7311103, 0.2818488, 0.62131476, 0.0026506782)
+bones/38/rotation = Quaternion(0.7311103, 0.2818487, 0.62131476, 0.0026506782)
 bones/39/position = Vector3(-1.9364439, 4.9508576, -0.46269393)
 bones/39/rotation = Quaternion(0.72110194, -0.096083805, -0.67613083, -0.116734736)
 bones/40/position = Vector3(2.0979843, 2.8022969, 0.81814)
@@ -55,9 +60,9 @@ bones/40/rotation = Quaternion(-5.8497326e-13, 0.86336696, -6.726024e-12, 0.5045
 bones/41/position = Vector3(-1.9707056, 2.8022969, 0.8845876)
 bones/41/rotation = Quaternion(-1.0583569e-12, -0.8351082, 2.6267267e-12, 0.5500857)
 bones/48/position = Vector3(-0.9028476, -0.66014975, 7.009962)
-bones/48/rotation = Quaternion(-0.34615284, -0.44463015, 0.65958154, 0.49742788)
+bones/48/rotation = Quaternion(-0.34615287, -0.44463018, 0.65958154, 0.49742788)
 bones/49/position = Vector3(0.9227612, -0.68916214, 7.021668)
-bones/49/rotation = Quaternion(-0.32800236, 0.44049895, -0.6809128, 0.48449236)
+bones/49/rotation = Quaternion(-0.32800233, 0.44049895, -0.6809128, 0.4844924)
 bones/50/position = Vector3(0, -0.13997418, 4.8430305)
 bones/50/rotation = Quaternion(5.8696514e-06, 0.7071068, 0.7071068, 5.8696514e-06)
 bones/59/rotation = Quaternion(-0.19215071, -0.64581203, 0.7162408, -0.1816701)
@@ -77,7 +82,7 @@ bones/78/rotation = Quaternion(-9.259807e-09, 1.21271055e-08, 0.15168639, 0.9884
 bones/79/rotation = Quaternion(0.0031627023, -4.4982727e-08, -0.041587595, 0.9991299)
 bones/79/scale = Vector3(1, 1.1417266, 1.0000001)
 bones/89/position = Vector3(0.0745017, 2.1220255, -0.032507446)
-bones/89/rotation = Quaternion(-0.17742833, 0.7885457, -0.44218662, -0.38882622)
+bones/89/rotation = Quaternion(-0.17742835, 0.7885458, -0.44218665, -0.3888262)
 bones/91/rotation = Quaternion(0.0013056529, 0.9987533, 0.04990116, 0.000109177825)
 bones/96/rotation = Quaternion(-0.016972618, -0.10846625, 0.05832394, 0.9922426)
 bones/98/rotation = Quaternion(1.7791592e-08, -1.43843755e-08, -0.15138105, 0.9884755)
@@ -105,16 +110,16 @@ bones/143/rotation = Quaternion(-0.5398889, -0.05193988, 0.01831922, 0.83993256)
 bones/144/rotation = Quaternion(0.031258862, 0.97493315, 0.06458966, -0.21060978)
 bones/146/rotation = Quaternion(-0.5484925, -0.029218167, 0.02465377, 0.83528113)
 bones/148/rotation = Quaternion(-0.54849243, -0.029218182, 0.024653768, 0.8352812)
-bones/149/rotation = Quaternion(-1.7823988e-08, 1.1989226e-08, 0.19921944, 0.97995496)
+bones/149/rotation = Quaternion(-1.7823988e-08, 1.1989225e-08, 0.19921942, 0.979955)
 bones/151/rotation = Quaternion(-0.5133316, -0.017177207, -0.18788067, 0.83719563)
-bones/152/rotation = Quaternion(-1.9242474e-08, 4.106259e-09, 0.1992194, 0.97995496)
+bones/152/rotation = Quaternion(-1.9242476e-08, 4.1062593e-09, 0.1992194, 0.979955)
 bones/153/rotation = Quaternion(-0.54845977, -0.03031023, 0.025370859, 0.8352422)
 bones/158/rotation = Quaternion(-0.52674884, 0.053960804, -0.029197738, 0.84780395)
 bones/163/position = Vector3(-1.2117742, -0.7574644, 6.1844473)
 bones/163/rotation = Quaternion(-0.23330203, -0.5129209, 0.52586895, 0.63713753)
 bones/164/rotation = Quaternion(-0.012584122, 0.0030465256, -0.005575844, 0.9999007)
 bones/211/position = Vector3(1.2516013, -0.81548923, 6.2078586)
-bones/211/rotation = Quaternion(-0.23367167, 0.49701345, -0.5707438, 0.6104316)
+bones/211/rotation = Quaternion(-0.23367162, 0.49701348, -0.57074374, 0.6104316)
 bones/212/rotation = Quaternion(-0.07223597, -0.106176205, -0.15398888, 0.9796918)
 bones/259/position = Vector3(-1.2117741, -0.7574644, 6.184448)
 bones/259/rotation = Quaternion(-0.23330197, -0.5129209, 0.5258689, 0.63713753)
@@ -152,5 +157,19 @@ script = ExtResource("3_alqd0")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1349929311]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.192858, 0)
 shape = SubResource("SphereShape3D_6ivru")
+
+[node name="DetectionArea" type="Area3D" parent="." unique_id=960005786]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.9903316, 0)
+collision_layer = 0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="DetectionArea" unique_id=1329643015]
+shape = SubResource("CylinderShape3D_mn8b7")
+
+[node name="Timer" type="Timer" parent="." unique_id=1315343202]
+wait_time = 3.0
+one_shot = true
+
+[connection signal="area_entered" from="DetectionArea" to="." method="_on_detection_area_area_entered"]
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
 
 [editable path="NexoITCH"]
