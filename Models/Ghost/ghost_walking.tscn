@@ -11,17 +11,21 @@ shader = ExtResource("2_mn8b7")
 shader_parameter/left_color = Color(0.4, 0.2, 0.6, 1)
 shader_parameter/right_color = Color(0.81738985, 0.1031801, 0.32945636, 1)
 
-[sub_resource type="SphereShape3D" id="SphereShape3D_6ivru"]
-radius = 1.5
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_2n1ei"]
+radius = 2.0
+height = 10.0
 
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_mn8b7"]
 radius = 20.0
 
 [node name="GhostWalking" type="CharacterBody3D" unique_id=751222499]
 transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0, 0, 0)
+collision_layer = 2
+motion_mode = 1
 script = ExtResource("1_mn8b7")
 
 [node name="NexoITCH" parent="." unique_id=2127654228 instance=ExtResource("1_k4h3h")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 
 [node name="Skeleton3D" parent="NexoITCH/char_grp/rig" parent_id_path=PackedInt32Array(2127654228, 1577919322) index="0" unique_id=558243219]
 bones/0/position = Vector3(0.8560016, 6.2034593, -2.0495112)
@@ -155,8 +159,8 @@ surface_material_override/1 = SubResource("ShaderMaterial_tl2pb")
 script = ExtResource("3_alqd0")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1349929311]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.192858, 0)
-shape = SubResource("SphereShape3D_6ivru")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5, 0)
+shape = SubResource("CapsuleShape3D_2n1ei")
 
 [node name="DetectionArea" type="Area3D" parent="." unique_id=960005786]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.9903316, 0)

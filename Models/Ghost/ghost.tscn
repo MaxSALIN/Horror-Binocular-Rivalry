@@ -10,8 +10,9 @@ shader = ExtResource("2_g1vtt")
 shader_parameter/left_color = Color(0.4, 0.2, 0.6, 1)
 shader_parameter/right_color = Color(0.81738985, 0.1031801, 0.32945636, 1)
 
-[sub_resource type="SphereShape3D" id="SphereShape3D_6ivru"]
-radius = 1.5
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_g1vtt"]
+radius = 2.0
+height = 10.0
 
 [node name="Ghost" type="CharacterBody3D" unique_id=751222499]
 transform = Transform3D(0.2, 0, 0, 0, 0.2, 0, 0, 0, 0.2, 0, 0, 0)
@@ -149,8 +150,8 @@ bones/336/rotation = Quaternion(-0.12019991, 0.8445258, -0.46650887, -0.23387569
 surface_material_override/1 = SubResource("ShaderMaterial_tl2pb")
 script = ExtResource("3_bki1l")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1349929311]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5.192858, 0)
-shape = SubResource("SphereShape3D_6ivru")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1300181499]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5, 0)
+shape = SubResource("CapsuleShape3D_g1vtt")
 
 [editable path="NexoITCH"]

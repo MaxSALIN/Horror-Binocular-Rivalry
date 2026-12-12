@@ -11,7 +11,7 @@ var timer : Timer
 func _ready() -> void:
 	detection_area = $DetectionArea
 	animation_player = $NexoITCH/AnimationPlayer
-	move_speed = 2.0
+	move_speed = 7.0
 	timer = $Timer
 	animation_player.play("Idle")
 
@@ -23,11 +23,11 @@ func _physics_process(delta: float) -> void:
 
 func _on_detection_area_area_entered(area: Area3D) -> void:
 	if area.is_in_group("player"):
-		animation_player.play("Walk")
-		velocity.z = move_speed
 		if timer.is_stopped():
+			animation_player.play("Walk")
+			velocity = -global_transform.basis.z * move_speed
 			timer.start()
-		print("WALKING STARTED")
+			print("WALKING STARTED")
 
 
 func _on_timer_timeout() -> void:
