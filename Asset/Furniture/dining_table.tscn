@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://35bv5fa8c4my"]
+
+[ext_resource type="PackedScene" uid="uid://v1rkg5amhp1i" path="res://Asset/Furniture/dining_table_4k/dining_table_4k.gltf" id="1_0m0i8"]
+[ext_resource type="Texture2D" uid="uid://ba352mwaov021" path="res://Asset/Furniture/dining_table_4k/textures/dining_table_diff_4k.png" id="2_rwbhj"]
+[ext_resource type="Texture2D" uid="uid://cqoqe1gka7bco" path="res://Asset/Furniture/dining_table_4k/textures/dining_table_nor_gl_4k.png" id="3_8wlmj"]
+[ext_resource type="Texture2D" uid="uid://fxh4prwpi48u" path="res://Asset/Furniture/dining_table_4k/textures/dining_table_rough_4k.png" id="4_jprmc"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_16f5f"]
+albedo_texture = ExtResource("2_rwbhj")
+roughness_texture = ExtResource("4_jprmc")
+normal_enabled = true
+normal_texture = ExtResource("3_8wlmj")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3ejwx"]
+albedo_texture = ExtResource("2_rwbhj")
+roughness_texture = ExtResource("4_jprmc")
+normal_enabled = true
+normal_texture = ExtResource("3_8wlmj")
+
+[node name="dining_table_4k" unique_id=701206981 instance=ExtResource("1_0m0i8")]
+
+[node name="dining_table" parent="." index="0" unique_id=122686439]
+surface_material_override/0 = SubResource("StandardMaterial3D_16f5f")
+
+[node name="dining_table_cloth" parent="." index="1" unique_id=103080419]
+surface_material_override/0 = SubResource("StandardMaterial3D_3ejwx")

@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://vkmeov0c7f3"]
+
+[ext_resource type="PackedScene" uid="uid://x8fbx0mqb7y2" path="res://Asset/Furniture/GreenChair_01_4k/GreenChair_01_4k.gltf" id="1_7s2gy"]
+[ext_resource type="Texture2D" uid="uid://dychdsphdffxt" path="res://Asset/Furniture/GreenChair_01_4k/textures/GreenChair_01_diff_4k.png" id="2_ep58m"]
+[ext_resource type="Texture2D" uid="uid://dt8rvoi8liig4" path="res://Asset/Furniture/GreenChair_01_4k/textures/GreenChair_01_metallic_4k.png" id="3_311rq"]
+[ext_resource type="Texture2D" uid="uid://3mqplnnttiev" path="res://Asset/Furniture/GreenChair_01_4k/textures/GreenChair_01_nor_gl_4k.png" id="4_gc01j"]
+[ext_resource type="Texture2D" uid="uid://daa3w63gdk2n7" path="res://Asset/Furniture/GreenChair_01_4k/textures/GreenChair_01_roughness_4k.png" id="5_3qky5"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3nbhx"]
+albedo_texture = ExtResource("2_ep58m")
+metallic = 1.0
+metallic_texture = ExtResource("3_311rq")
+roughness_texture = ExtResource("5_3qky5")
+normal_enabled = true
+normal_texture = ExtResource("4_gc01j")
+
+[node name="GreenChair_01_4k" unique_id=703501659 instance=ExtResource("1_7s2gy")]
+
+[node name="GreenChair_01" parent="." index="0" unique_id=1631985690]
+surface_material_override/0 = SubResource("StandardMaterial3D_3nbhx")

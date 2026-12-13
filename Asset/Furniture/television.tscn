@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://c88x1c6ft0if4"]
+
+[ext_resource type="PackedScene" uid="uid://cr3iucs2wy1jy" path="res://Asset/Furniture/Television_01_4k/Television_01_4k.gltf" id="1_gctek"]
+[ext_resource type="Texture2D" uid="uid://2qrg0ky1wjaw" path="res://Asset/Furniture/Television_01_4k/textures/Television_01_diff_4k.png" id="2_dwnta"]
+[ext_resource type="Texture2D" uid="uid://ba8l8al08y60x" path="res://Asset/Furniture/Television_01_4k/textures/Television_01_metallic_4k.png" id="3_0hsfk"]
+[ext_resource type="Texture2D" uid="uid://do11d5xqviirr" path="res://Asset/Furniture/Television_01_4k/textures/Television_01_nor_gl_4k.png" id="4_pomne"]
+[ext_resource type="Texture2D" uid="uid://b6sc2siv7hvlv" path="res://Asset/Furniture/Television_01_4k/textures/Television_01_roughness_4k.png" id="5_aoso4"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yfl4c"]
+albedo_texture = ExtResource("2_dwnta")
+metallic = 1.0
+metallic_texture = ExtResource("3_0hsfk")
+roughness_texture = ExtResource("5_aoso4")
+normal_enabled = true
+normal_texture = ExtResource("4_pomne")
+
+[sub_resource type="BoxMesh" id="BoxMesh_ifeic"]
+size = Vector3(0.36242676, 0.27724457, 0.018310547)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ftwxc"]
+transparency = 1
+emission_enabled = true
+emission = Color(4.137, 4.869, 4.448, 1)
+emission_energy_multiplier = 0.12
+
+[sub_resource type="SphereMesh" id="SphereMesh_gctek"]
+radius = 0.12
+height = 0.01
+is_hemisphere = true
+
+[node name="Television_01_4k" unique_id=1819137091 instance=ExtResource("1_gctek")]
+
+[node name="Television_01" parent="." index="0" unique_id=818855920]
+surface_material_override/0 = SubResource("StandardMaterial3D_yfl4c")
+
+[node name="emisive_tv" type="Node3D" parent="." index="1" unique_id=265338765]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="emisive_tv" index="0" unique_id=852934430]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.08932488, 0.25785455, 0.17016557)
+mesh = SubResource("BoxMesh_ifeic")
+surface_material_override/0 = SubResource("StandardMaterial3D_ftwxc")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="emisive_tv" index="1" unique_id=879807453]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -0.08932488, 0.25785455, 0.18399268)
+mesh = SubResource("SphereMesh_gctek")
+surface_material_override/0 = SubResource("StandardMaterial3D_ftwxc")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="emisive_tv" index="2" unique_id=184782613]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -0.036742263, 0.25785455, 0.18399268)
+mesh = SubResource("SphereMesh_gctek")
+surface_material_override/0 = SubResource("StandardMaterial3D_ftwxc")

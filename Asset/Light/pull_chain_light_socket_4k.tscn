@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://c8rlwjbau4ydn"]
+
+[ext_resource type="PackedScene" uid="uid://b2aujf2lklbn3" path="res://Asset/Light/pull_chain_light_socket_4k/pull_chain_light_socket_4k.gltf" id="1_3fa11"]
+[ext_resource type="Texture2D" uid="uid://b2bp16jm8rhnl" path="res://Asset/Light/pull_chain_light_socket_4k/textures/pull_chain_light_socket_diff_4k.png" id="2_v7u8e"]
+[ext_resource type="Texture2D" uid="uid://bwds2ul2lnnoi" path="res://Asset/Light/pull_chain_light_socket_4k/textures/pull_chain_light_socket_metal_4k.png" id="3_fpoyc"]
+[ext_resource type="Texture2D" uid="uid://p4866i4kevns" path="res://Asset/Light/pull_chain_light_socket_4k/textures/pull_chain_light_socket_nor_gl_4k.png" id="4_3cdup"]
+[ext_resource type="Texture2D" uid="uid://dlwbkibqrkjn4" path="res://Asset/Light/pull_chain_light_socket_4k/textures/pull_chain_light_socket_rough_4k.png" id="5_onsf1"]
+[ext_resource type="PackedScene" uid="uid://b1bdlej7mt1uc" path="res://Asset/Light/lightbulb_led_1k.tscn" id="6_v7u8e"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pi1ij"]
+albedo_texture = ExtResource("2_v7u8e")
+metallic = 1.0
+metallic_texture = ExtResource("3_fpoyc")
+roughness_texture = ExtResource("5_onsf1")
+normal_enabled = true
+normal_texture = ExtResource("4_3cdup")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_on3sj"]
+albedo_texture = ExtResource("2_v7u8e")
+metallic = 1.0
+metallic_texture = ExtResource("3_fpoyc")
+roughness_texture = ExtResource("5_onsf1")
+normal_enabled = true
+normal_texture = ExtResource("4_3cdup")
+
+[sub_resource type="SphereMesh" id="SphereMesh_16f5f"]
+radius = 0.03
+height = 0.06
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_v7u8e"]
+transparency = 1
+emission_enabled = true
+emission = Color(1, 0.9137255, 0.8039216, 1)
+emission_energy_multiplier = 3.5
+
+[node name="pull_chain_light_socket_4k" unique_id=115229372 instance=ExtResource("1_3fa11")]
+
+[node name="pull_chain_light_socket" parent="." index="0" unique_id=954451070]
+surface_material_override/0 = SubResource("StandardMaterial3D_pi1ij")
+
+[node name="pull_chain_light_socket_chain" parent="." index="1" unique_id=1797064441]
+surface_material_override/0 = SubResource("StandardMaterial3D_on3sj")
+
+[node name="lightbulb_led_1k" parent="." index="2" unique_id=1769323039 instance=ExtResource("6_v7u8e")]
+transform = Transform3D(0.75, 0, 0, 0, -0.75, 1.13246855e-07, 0, -1.13246855e-07, -0.75, 0, -0.03773633, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="lightbulb_led_1k" index="1" unique_id=993917850]
+transform = Transform3D(1, 0, 0, 0, 1, -1.4210855e-14, 0, 1.4210855e-14, 1, 0, 0.06126753, -9.25114e-09)
+mesh = SubResource("SphereMesh_16f5f")
+surface_material_override/0 = SubResource("StandardMaterial3D_v7u8e")

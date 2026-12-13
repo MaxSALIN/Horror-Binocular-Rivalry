@@ -26,6 +26,24 @@ uv1_world_triplanar = true
 [node name="Hallway" parent="." unique_id=2091208840 instance=ExtResource("1_psvwb")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5977421, -0.0047171116, 2.8750107)
 
+[node name="SpotLight3D" type="SpotLight3D" parent="Hallway" unique_id=1355123781]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -1.8146466, 1.921562, -0.9409021)
+spot_attenuation = 2.58
+spot_angle = 38.19059
+spot_angle_attenuation = 0.39229226
+
+[node name="SpotLight3D2" type="SpotLight3D" parent="Hallway" unique_id=1584604604]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -1.8146466, 1.921562, 2.2378576)
+spot_attenuation = 2.58
+spot_angle = 38.19059
+spot_angle_attenuation = 0.39229226
+
+[node name="SpotLight3D3" type="SpotLight3D" parent="Hallway" unique_id=914116006]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0.34777606, 1.9215621, 5.0698576)
+spot_attenuation = 2.58
+spot_angle = 38.19059
+spot_angle_attenuation = 0.39229226
+
 [node name="Entry" parent="." unique_id=414907670 instance=ExtResource("2_5utvg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.12936716, 0, -0.050974786)
 
@@ -43,6 +61,13 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.851991, 0, 7.6129875)
 
 [node name="Top" type="MeshInstance3D" parent="." unique_id=199495745]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.469985, 3.0670075)
-visible = false
 mesh = SubResource("BoxMesh_dlels")
 surface_material_override/0 = SubResource("StandardMaterial3D_8q6yl")
+
+[node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=251111240]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -3.9928277, 2.3356316, 1.7022536)
+light_color = Color(1, 0.9411765, 0.6901961, 1)
+light_energy = 3.851
+light_volumetric_fog_energy = 6.069
+spot_range = 3.1788645
+spot_angle = 31.800892

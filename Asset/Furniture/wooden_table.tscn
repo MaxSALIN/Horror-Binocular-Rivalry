@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://bb485pttn0l45"]
+
+[ext_resource type="PackedScene" uid="uid://0mscmd6qc51x" path="res://Asset/Furniture/WoodenTable_03_4k/WoodenTable_03_4k.gltf" id="1_u0i57"]
+[ext_resource type="Texture2D" uid="uid://bb8op2v2y7bkp" path="res://Asset/Furniture/WoodenTable_03_4k/textures/WoodenTable_03_diff_4k.png" id="2_pni13"]
+[ext_resource type="Texture2D" uid="uid://c4hrre16bwesw" path="res://Asset/Furniture/WoodenTable_03_4k/textures/WoodenTable_03_metallic_4k.png" id="3_2merp"]
+[ext_resource type="Texture2D" uid="uid://b3kmqxspvrbnb" path="res://Asset/Furniture/WoodenTable_03_4k/textures/WoodenTable_03_nor_gl_4k.png" id="4_dln3v"]
+[ext_resource type="Texture2D" uid="uid://bqhfgn18tts52" path="res://Asset/Furniture/WoodenTable_03_4k/textures/WoodenTable_03_roughness_4k.png" id="5_ebqah"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_k7ptg"]
+albedo_texture = ExtResource("2_pni13")
+metallic = 1.0
+metallic_texture = ExtResource("3_2merp")
+roughness_texture = ExtResource("5_ebqah")
+normal_enabled = true
+normal_texture = ExtResource("4_dln3v")
+
+[node name="WoodenTable_03_4k" unique_id=979544830 instance=ExtResource("1_u0i57")]
+
+[node name="WoodenTable_03_drawer02" parent="." index="0" unique_id=66860068]
+surface_material_override/0 = SubResource("StandardMaterial3D_k7ptg")
+
+[node name="WoodenTable_03_door" parent="." index="1" unique_id=471652864]
+surface_material_override/0 = SubResource("StandardMaterial3D_k7ptg")
+
+[node name="WoodenTable_03_body" parent="." index="2" unique_id=1487393914]
+surface_material_override/0 = SubResource("StandardMaterial3D_k7ptg")
+
+[node name="WoodenTable_03_drawer04" parent="." index="3" unique_id=240914021]
+surface_material_override/0 = SubResource("StandardMaterial3D_k7ptg")
+
+[node name="WoodenTable_03_drawer03" parent="." index="4" unique_id=467530814]
+surface_material_override/0 = SubResource("StandardMaterial3D_k7ptg")
+
+[node name="WoodenTable_03_drawer01" parent="." index="5" unique_id=611993133]
+surface_material_override/0 = SubResource("StandardMaterial3D_k7ptg")

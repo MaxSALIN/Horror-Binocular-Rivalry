@@ -13,6 +13,7 @@
 [ext_resource type="Texture2D" uid="uid://2ggygy4rfi0t" path="res://Textures/worn_wood/fine_grained_wood_col_4k.png" id="11_0agh2"]
 [ext_resource type="Texture2D" uid="uid://dgsj5fa6g3q0" path="res://Textures/worn_wood/fine_grained_wood_nor_gl_4k.png" id="12_tlmqa"]
 [ext_resource type="Texture2D" uid="uid://dg8v1gtlijae0" path="res://Textures/worn_wood/fine_grained_wood_rough_4k.png" id="13_ho0kc"]
+[ext_resource type="PackedScene" uid="uid://c8rlwjbau4ydn" path="res://Asset/Light/pull_chain_light_socket_4k.tscn" id="14_tlmqa"]
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_wtnd2"]
 size = Vector2(3.3, 3)
@@ -28,22 +29,22 @@ uv1_world_triplanar = true
 [sub_resource type="BoxMesh" id="BoxMesh_l35x5"]
 size = Vector3(3.226, 2.5, 0.2)
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6ivru"]
-albedo_texture = ExtResource("2_cua5g")
-roughness_texture = ExtResource("6_0agh2")
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tyerg"]
+albedo_texture = ExtResource("3_utt0w")
+roughness_texture = ExtResource("9_ho0kc")
 normal_enabled = true
-normal_texture = ExtResource("5_f8wqy")
+normal_texture = ExtResource("8_tlmqa")
 uv1_triplanar = true
 uv1_world_triplanar = true
 
 [sub_resource type="BoxMesh" id="BoxMesh_jnkud"]
 size = Vector3(0.2, 2.5, 2.999)
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_tyerg"]
-albedo_texture = ExtResource("3_utt0w")
-roughness_texture = ExtResource("9_ho0kc")
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6ivru"]
+albedo_texture = ExtResource("2_cua5g")
+roughness_texture = ExtResource("6_0agh2")
 normal_enabled = true
-normal_texture = ExtResource("8_tlmqa")
+normal_texture = ExtResource("5_f8wqy")
 uv1_triplanar = true
 uv1_world_triplanar = true
 
@@ -84,7 +85,7 @@ surface_material_override/0 = SubResource("StandardMaterial3D_8ccmo")
 [node name="bw_1" type="MeshInstance3D" parent="." unique_id=754891282]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.049, 1.2, -1.475)
 mesh = SubResource("BoxMesh_l35x5")
-surface_material_override/0 = SubResource("StandardMaterial3D_6ivru")
+surface_material_override/0 = SubResource("StandardMaterial3D_tyerg")
 
 [node name="bw_2" type="MeshInstance3D" parent="." unique_id=1797369615]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.6444409, 1.1999999, -0.008145431)
@@ -94,7 +95,7 @@ surface_material_override/0 = SubResource("StandardMaterial3D_6ivru")
 [node name="bw_3" type="MeshInstance3D" parent="." unique_id=989845916]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.045, 1.2, 1.578)
 mesh = SubResource("BoxMesh_l35x5")
-surface_material_override/0 = SubResource("StandardMaterial3D_tyerg")
+surface_material_override/0 = SubResource("StandardMaterial3D_6ivru")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1160726678]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7, 1.2, 1.2702476)
@@ -162,3 +163,6 @@ surface_material_override/0 = SubResource("StandardMaterial3D_qyinu")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.680056, 0.048, 1.161158)
 mesh = SubResource("BoxMesh_3yobd")
 surface_material_override/0 = SubResource("StandardMaterial3D_qyinu")
+
+[node name="pull_chain_light_socket_4k" parent="." unique_id=115229372 instance=ExtResource("14_tlmqa")]
+transform = Transform3D(0.36487675, 0, 0.93105584, 0, 1, 0, -0.93105584, 0, 0.36487675, 0.034879223, 2.420734, 0.11088349)

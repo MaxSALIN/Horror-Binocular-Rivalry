@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://cog64ipn2yp6j"]
+
+[ext_resource type="PackedScene" uid="uid://b7r5li8v81tmn" path="res://Asset/Furniture/Shelf_01_4k/Shelf_01_4k.gltf" id="1_mjf5n"]
+[ext_resource type="Texture2D" uid="uid://mcv2en6v71b3" path="res://Asset/Furniture/Shelf_01_4k/textures/Shelf_01_diff_4k.png" id="2_waqo1"]
+[ext_resource type="Texture2D" uid="uid://6gw6mrpl21ha" path="res://Asset/Furniture/Shelf_01_4k/textures/Shelf_01_nor_gl_4k.png" id="3_3q47c"]
+[ext_resource type="Texture2D" uid="uid://cvk7hyvihbe8w" path="res://Asset/Furniture/Shelf_01_4k/textures/Shelf_01_roughness_4k.png" id="4_r2832"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8rjbi"]
+albedo_texture = ExtResource("2_waqo1")
+roughness_texture = ExtResource("4_r2832")
+normal_enabled = true
+normal_texture = ExtResource("3_3q47c")
+
+[node name="Shelf_01_4k" unique_id=1628846212 instance=ExtResource("1_mjf5n")]
+
+[node name="Shelf_01" parent="." index="0" unique_id=1230741923]
+surface_material_override/0 = SubResource("StandardMaterial3D_8rjbi")

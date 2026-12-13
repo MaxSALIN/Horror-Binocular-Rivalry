@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://dxgphwdocbxqn"]
+
+[ext_resource type="PackedScene" uid="uid://5obbqicvqap" path="res://Asset/Furniture/painted_wooden_cabinet_4k/painted_wooden_cabinet_4k.gltf" id="1_w074t"]
+[ext_resource type="Texture2D" uid="uid://5sfswd3ctghx" path="res://Asset/Furniture/painted_wooden_cabinet_4k/textures/painted_wooden_cabinet_diff_4k.png" id="2_4403c"]
+[ext_resource type="Texture2D" uid="uid://d37r0835qaxwg" path="res://Asset/Furniture/painted_wooden_cabinet_4k/textures/painted_wooden_cabinet_metal_4k.png" id="3_2p4wp"]
+[ext_resource type="Texture2D" uid="uid://ba3umabngmiub" path="res://Asset/Furniture/painted_wooden_cabinet_4k/textures/painted_wooden_cabinet_nor_gl_4k.png" id="4_2msxr"]
+[ext_resource type="Texture2D" uid="uid://cqgstjhglptor" path="res://Asset/Furniture/painted_wooden_cabinet_4k/textures/painted_wooden_cabinet_rough_4k.png" id="5_aifia"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ga33g"]
+albedo_texture = ExtResource("2_4403c")
+metallic = 1.0
+metallic_texture = ExtResource("3_2p4wp")
+roughness_texture = ExtResource("5_aifia")
+normal_enabled = true
+normal_texture = ExtResource("4_2msxr")
+
+[node name="painted_wooden_cabinet_4k" unique_id=920311662 instance=ExtResource("1_w074t")]
+
+[node name="painted_wooden_cabinet" parent="." index="0" unique_id=1917697433]
+surface_material_override/0 = SubResource("StandardMaterial3D_ga33g")
+
+[node name="painted_wooden_cabinet_door_02" parent="." index="1" unique_id=1043897516]
+surface_material_override/0 = SubResource("StandardMaterial3D_ga33g")
+
+[node name="painted_wooden_cabinet_door_01" parent="." index="2" unique_id=817364138]
+surface_material_override/0 = SubResource("StandardMaterial3D_ga33g")
+
+[node name="painted_wooden_cabinet_drawer_02" parent="." index="3" unique_id=324833861]
+surface_material_override/0 = SubResource("StandardMaterial3D_ga33g")
+
+[node name="painted_wooden_cabinet_drawer_01" parent="." index="4" unique_id=614811510]
+surface_material_override/0 = SubResource("StandardMaterial3D_ga33g")
