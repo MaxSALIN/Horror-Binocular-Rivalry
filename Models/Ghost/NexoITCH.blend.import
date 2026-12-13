@@ -4,12 +4,11 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://b4cfwtyr2qvs2"
-path="res://.godot/imported/NexoITCH.blend-693bbe82cf593be6c717bccf88cce2e7.scn"
+valid=false
 
 [deps]
 
 source_file="res://Models/Ghost/NexoITCH.blend"
-dest_files=["res://.godot/imported/NexoITCH.blend-693bbe82cf593be6c717bccf88cce2e7.scn"]
 
 [params]
 

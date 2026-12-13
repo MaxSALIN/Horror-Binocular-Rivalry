@@ -27,7 +27,7 @@ script = ExtResource("1_mn8b7")
 [node name="NexoITCH" parent="." unique_id=2127654228 instance=ExtResource("1_k4h3h")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
 
-[node name="Skeleton3D" parent="NexoITCH/char_grp/rig" parent_id_path=PackedInt32Array(2127654228, 1577919322) index="0" unique_id=558243219]
+[node name="Skeleton3D" parent="NexoITCH/char_grp/rig" parent_id_path=PackedInt32Array(2127654228, 651211040) index="0" unique_id=897598202]
 bones/0/position = Vector3(0.8560016, 6.2034593, -2.0495112)
 bones/0/rotation = Quaternion(0, 0.023496384, 0, 0.999724)
 bones/1/position = Vector3(-0.8397114, 6.0405545, -2.32645)
@@ -154,7 +154,7 @@ bones/328/rotation = Quaternion(-0.19525921, -0.62970436, 0.7306071, -0.17765015
 bones/331/rotation = Quaternion(0.96851283, -0.01778713, -0.2401852, -0.06306879)
 bones/336/rotation = Quaternion(-0.12019991, 0.8445258, -0.46650887, -0.23387569)
 
-[node name="Nexo" parent="NexoITCH/char_grp/rig/Skeleton3D" index="0" unique_id=54768809]
+[node name="Nexo" parent="NexoITCH/char_grp/rig/Skeleton3D" index="0" unique_id=174355710]
 surface_material_override/1 = SubResource("ShaderMaterial_tl2pb")
 script = ExtResource("3_alqd0")
 
@@ -173,7 +173,7 @@ shape = SubResource("CylinderShape3D_mn8b7")
 wait_time = 3.0
 one_shot = true
 
-[connection signal="area_entered" from="DetectionArea" to="." method="_on_detection_area_area_entered"]
+[connection signal="body_entered" from="DetectionArea" to="." method="_on_detection_area_body_entered"]
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
 
 [editable path="NexoITCH"]

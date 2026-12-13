@@ -1,7 +1,7 @@
 extends CharacterBody3D
 
 
-var player : Area3D
+var player : CharacterBody3D
 var head : BoneAttachment3D
 var detection_area : Area3D
 var ray : RayCast3D
@@ -25,7 +25,7 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _physics_process(delta: float) -> void:
 	if player and has_line_of_sight(player):
-		var cam = player.get_node("../XRCamera3D")
+		var cam = player.get_node("XROrigin3D/XRCamera3D")
 		look_modifier.target_node = look_modifier.get_path_to(cam)
 	
 		look_modifier.influence = move_toward(look_modifier.influence, 1.0, delta * look_speed)
@@ -42,13 +42,13 @@ func has_line_of_sight(target: Node3D) -> bool:
 	return false
 
 
-func _on_detection_area_area_entered(area: Area3D) -> void:
-	if area.is_in_group("player"):
-		player = area
-		print("player IN")
+func _on_detection_area_body_entered(body: Node3D) -> void:
+	if body.is_in_group("player"):
+		player = body
+		print("PLAYER IN")
 
 
-func _on_detection_area_area_exited(area: Area3D) -> void:
-	if area == player:
+func _on_detection_area_body_exited(body: Node3D) -> void:
+	if body == player:
 		player = null
-		print("player OUT")
+		print("PLAYER OUT")

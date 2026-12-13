@@ -7,10 +7,11 @@
 height = 1.7
 
 [node name="Player" type="CharacterBody3D" unique_id=1358396764 groups=["player"]]
+collision_mask = 7
 script = ExtResource("1_4ntmi")
-
-[node name="XROrigin3D" parent="." unique_id=1938383279 instance=ExtResource("1_l8h54")]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1468720141]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 shape = SubResource("CapsuleShape3D_btcbx")
+
+[node name="XROrigin3D" parent="." unique_id=1938383279 instance=ExtResource("1_l8h54")]

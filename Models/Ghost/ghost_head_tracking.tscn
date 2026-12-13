@@ -12,7 +12,7 @@ shader_parameter/left_color = Color(0.4, 0.2, 0.6, 1)
 shader_parameter/right_color = Color(0.81738985, 0.1031801, 0.32945636, 1)
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_u0e5u"]
-radius = 2.0
+radius = 0.89208984
 height = 10.0
 
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_u0e5u"]
@@ -24,9 +24,9 @@ collision_layer = 2
 script = ExtResource("1_u0e5u")
 
 [node name="NexoITCH" parent="." unique_id=2127654228 instance=ExtResource("1_tdbff")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 0, 0)
+transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, 0, 0, 0)
 
-[node name="Skeleton3D" parent="NexoITCH/char_grp/rig" parent_id_path=PackedInt32Array(2127654228, 1577919322) index="0" unique_id=558243219]
+[node name="Skeleton3D" parent="NexoITCH/char_grp/rig" parent_id_path=PackedInt32Array(2127654228, 651211040) index="0" unique_id=897598202]
 bones/0/position = Vector3(0.8560016, 6.2034593, -2.0495112)
 bones/0/rotation = Quaternion(0, 0.023496384, 0, 0.999724)
 bones/1/position = Vector3(-0.8397114, 6.0405545, -2.32645)
@@ -153,7 +153,7 @@ bones/328/rotation = Quaternion(-0.19525921, -0.62970436, 0.7306071, -0.17765015
 bones/331/rotation = Quaternion(0.96851283, -0.01778713, -0.2401852, -0.06306879)
 bones/336/rotation = Quaternion(-0.12019991, 0.8445258, -0.46650887, -0.23387569)
 
-[node name="Nexo" parent="NexoITCH/char_grp/rig/Skeleton3D" index="0" unique_id=54768809]
+[node name="Nexo" parent="NexoITCH/char_grp/rig/Skeleton3D" index="0" unique_id=174355710]
 surface_material_override/1 = SubResource("ShaderMaterial_tl2pb")
 script = ExtResource("3_cr8yf")
 
@@ -182,7 +182,7 @@ collision_layer = 0
 [node name="CollisionShape3D" type="CollisionShape3D" parent="DetectionArea" unique_id=993114702]
 shape = SubResource("CylinderShape3D_u0e5u")
 
-[connection signal="area_entered" from="DetectionArea" to="." method="_on_detection_area_area_entered"]
-[connection signal="area_exited" from="DetectionArea" to="." method="_on_detection_area_area_exited"]
+[connection signal="body_entered" from="DetectionArea" to="." method="_on_detection_area_body_entered"]
+[connection signal="body_exited" from="DetectionArea" to="." method="_on_detection_area_body_exited"]
 
 [editable path="NexoITCH"]
