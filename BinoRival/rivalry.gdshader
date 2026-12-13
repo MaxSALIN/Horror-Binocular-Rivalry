@@ -3,17 +3,23 @@ shader_type spatial;
 uniform vec4 left_color : source_color;
 uniform vec4 right_color : source_color;
 
+uniform float glow_intensity = 2.0;
+
 void vertex() {
 
 }
 
 
 void fragment() {
+
     if (VIEW_INDEX == VIEW_MONO_LEFT) {
         ALBEDO = left_color.rgb;
+		EMISSION = left_color.rgb * glow_intensity;
     } else {
         ALBEDO = right_color.rgb;
+		EMISSION = right_color.rgb * glow_intensity;
     }
+	 
 }
 
 //void light() {

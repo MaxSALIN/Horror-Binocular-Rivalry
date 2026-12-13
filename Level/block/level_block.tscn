@@ -21,6 +21,11 @@
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_hx2h7"]
 
+[sub_resource type="Environment" id="Environment_sjjsu"]
+glow_enabled = true
+glow_intensity = 0.8
+glow_bloom = 0.1
+
 [node name="LevelBlock" type="Node3D" unique_id=1596481003]
 script = ExtResource("1_nbahc")
 ghost_head_tracking = ExtResource("2_l1y7w")
@@ -94,6 +99,9 @@ shape = SubResource("BoxShape3D_hx2h7")
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1.9915814, -0.04763621, 7.589691)
 
 [node name="Ghosts" type="Node3D" parent="." unique_id=82987681]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=662822154]
+environment = SubResource("Environment_sjjsu")
 
 [connection signal="area_entered" from="Interactions/Interaction_HeadTracking" to="Interactions/Interaction_HeadTracking" method="_on_area_entered"]
 [connection signal="body_entered" from="Interactions/Interaction_HeadTracking" to="Interactions/Interaction_HeadTracking" method="_on_body_entered"]
