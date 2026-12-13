@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://cnardq2mtc5m" path="res://Level/block/rooms/kitchen_living_r.tscn" id="4_k0cl5"]
 [ext_resource type="PackedScene" uid="uid://cnti32blicmg8" path="res://Level/block/rooms/m_bedroom.tscn" id="5_rfnem"]
 [ext_resource type="PackedScene" uid="uid://canbdw5v65aq6" path="res://Level/block/rooms/c_bedroom.tscn" id="6_rfnem"]
+[ext_resource type="PackedScene" uid="uid://brqrd8mj4b6vg" path="res://Player/player.tscn" id="7_x6ii1"]
 
 [node name="LevelBlock" type="Node3D" unique_id=1596481003]
 
@@ -26,3 +27,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.6333795, 0, 5.820329)
 
 [node name="c_bedroom" parent="." unique_id=732548468 instance=ExtResource("6_rfnem")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.851991, 0, 7.6129875)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1690478219]
+transform = Transform3D(1, 0, 0, 0, 0.13680913, 0.9905974, 0, -0.9905974, 0.13680913, 0, 6.2786164, 2.114489)
+
+[node name="Player" parent="." unique_id=1358396764 instance=ExtResource("7_x6ii1")]
+transform = Transform3D(-0.008136108, 0, 0.9999669, 0, 1, 0, -0.9999669, 0, -0.008136108, 0, 0, 0)

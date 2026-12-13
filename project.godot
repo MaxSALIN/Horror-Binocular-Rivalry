@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="TestEnvironment-Manipulation"
-run/main_scene="uid://ckjym22tdcqyx"
+run/main_scene="uid://vfvj7ked0hs0"
 config/features=PackedStringArray("4.7", "Forward Plus")
 
 [display]

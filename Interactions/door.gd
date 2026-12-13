@@ -1,38 +1,34 @@
-extends Node3D
+extends Interactable
+
+var opened: bool = false
+var can_trigger_signal: bool = true
 
 
-var opened : bool
-var can_trigger_signal : bool
-
-
-# Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	opened = false
-	can_trigger_signal = true
 	print(rotation)
 	print(global_rotation)
-	
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
-	
-	
-func _on_door_knob_clicked() -> void:
+
+var tween: Tween
+
+func interact() -> void:
+
 	if not can_trigger_signal:
 		return
+
 	can_trigger_signal = false
-	
-	if opened:
-		print("CLOSING")
-		rotation_degrees.y -= 90.0
-	else:
-		print("OPENING")
-		rotation_degrees.y += 90.0
+
+	var target_angle = -90.0 if opened else 90.0
+
+	tween = create_tween()
+	tween.tween_property(
+		self,
+		"rotation_degrees:y",
+		rotation_degrees.y + target_angle,
+		0.8
+	).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
+
 	opened = not opened
-	print(rotation)
-	print(global_rotation)
-	
-	await get_tree().create_timer(0.1).timeout
+
+	await tween.finished
 	can_trigger_signal = true
-	
