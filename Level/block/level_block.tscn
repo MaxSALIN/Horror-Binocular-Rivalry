@@ -69,7 +69,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5300899, 0.52312887, 1.907
 shape = SubResource("BoxShape3D_sjjsu")
 
 [node name="SpawnPoint" type="Node3D" parent="Interactions/Interaction_HeadTracking" unique_id=1893100789]
-transform = Transform3D(0.45274088, 0, 0.89164215, 0, 1, 0, -0.89164215, 0, 0.45274088, -5.221658, -0.04763621, 0.5619333)
+transform = Transform3D(-0.45853662, 0, -0.8886755, 0, 1, 0, 0.8886755, 0, -0.45853662, -5.221658, -0.04763621, 0.5619333)
 
 [node name="Interaction_Walking" type="Area3D" parent="Interactions" unique_id=1776641098 node_paths=PackedStringArray("spawn_point") groups=["interactable"]]
 visible = false

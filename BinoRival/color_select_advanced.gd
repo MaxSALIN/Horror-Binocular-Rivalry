@@ -34,6 +34,12 @@ func _ready() -> void:
 func update_shader_colors() -> void:
 	calculate_second_color()
 
+	if mesh == null:
+		return
+
+	if mesh.get_surface_count() == 0:
+		return
+
 	var mat = get_active_material(0) as ShaderMaterial
 
 	if mat == null:

@@ -67,5 +67,6 @@ transform = Transform3D(0.9252418, 0, -0.3793779, 0, 1, 0, 0.3793779, 0, 0.92524
 
 [node name="TurnFaceNPC" parent="." unique_id=340370603 instance=ExtResource("6_nb8nx")]
 transform = Transform3D(-0.7783305, 0, 0.6278548, 0, 1, 0, -0.6278548, 0, -0.7783305, -8.058385, 0.43683243, -7.9248676)
+script = null
 
 [connection signal="clicked" from="StartButton" to="." method="_on_start_button_clicked"]

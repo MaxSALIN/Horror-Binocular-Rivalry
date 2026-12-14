@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://jcru7rk4x4kw"]
+
+[ext_resource type="PackedScene" uid="uid://cc800mmqx3t4p" path="res://Models/Ghost/NexoITCH2.glb" id="1_ptylk"]
+[ext_resource type="Script" uid="uid://7lberxklnsct" path="res://BinoRival/color_select_advanced.gd" id="2_of40w"]
+[ext_resource type="Shader" uid="uid://bux7mwo4p6w7k" path="res://BinoRival/rivalry.gdshader" id="2_pc6t6"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_6ivru"]
+render_priority = 0
+shader = ExtResource("2_pc6t6")
+shader_parameter/left_color = Color(0.8470365, 0, 0.11439153, 1)
+shader_parameter/right_color = Color(1, 0, 0.034463268, 1)
+shader_parameter/glow_intensity = 2.0
+
+[node name="NexoITCH2" unique_id=1877050022 instance=ExtResource("1_ptylk")]
+
+[node name="Eyes" parent="char_grp/rig/Skeleton3D" parent_id_path=PackedInt32Array(1684286726) index="0" unique_id=663464781]
+material_override = SubResource("ShaderMaterial_6ivru")
+script = ExtResource("2_of40w")
+left_color = Color(0.8470365, 0, 0.11439153, 1)
