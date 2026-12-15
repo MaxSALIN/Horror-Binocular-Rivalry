@@ -299,7 +299,8 @@ transform = Transform3D(-0.9961947, 0, 0.08715581, 0, 1, 0, -0.08715581, 0, -0.9
 [node name="SpotLight3D" type="SpotLight3D" parent="Furniture/Television_01_4k" unique_id=2061801745]
 transform = Transform3D(-0.9999775, 0, 0.006691456, 0, 1, 0, -0.006691456, 0, -0.9999775, -0.08096844, 0.26575196, -0.09562659)
 light_color = Color(4.356244, 4.8687005, 4.6124725, 1)
-light_energy = 1.317
+light_energy = 0.683
+light_indirect_energy = 0.683
 light_volumetric_fog_energy = 7.287
 shadow_enabled = true
 spot_range = 5.933565

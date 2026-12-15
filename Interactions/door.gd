@@ -1,15 +1,12 @@
 extends Interactable
 
-var opened: bool = false
+signal door_opened
+
+@export var opened: bool = false
 var can_trigger_signal: bool = true
 
-
-func _ready() -> void:
-	print(rotation)
-	print(global_rotation)
-
-
 var tween: Tween
+
 
 func interact() -> void:
 
@@ -31,4 +28,8 @@ func interact() -> void:
 	opened = not opened
 
 	await tween.finished
+
+	if opened:
+		door_opened.emit()
+
 	can_trigger_signal = true
