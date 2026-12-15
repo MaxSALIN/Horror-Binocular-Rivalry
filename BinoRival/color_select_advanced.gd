@@ -24,7 +24,7 @@ var color_direction: float = 45.0:
 		update_shader_colors()
 
 
-var right_color: Color
+@export var right_color: Color
 
 
 func _ready() -> void:

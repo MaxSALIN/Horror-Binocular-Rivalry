@@ -3,7 +3,7 @@ shader_type spatial;
 uniform vec4 left_color : source_color;
 uniform vec4 right_color : source_color;
 
-uniform float glow_intensity = 2.0;
+uniform float glow_intensity = 1.5;
 
 void vertex() {
 

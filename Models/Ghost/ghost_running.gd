@@ -53,11 +53,11 @@ func _physics_process(delta: float) -> void:
 
 				reparent(camera)
 
-				position = Vector3(0.0, -1.7, -0.9)
+				position = Vector3(0.0, -1.85, -0.7)
 				rotation = Vector3(0.0, PI, 0.0)
 
 				create_tween().tween_property(
-					self, "position:z", -0.45, 0.08
+					self, "position:z", -0.45, 0.15
 				)
 
 				is_attached = true
