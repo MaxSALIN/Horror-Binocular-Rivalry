@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://cmi2fe51pnf0m"]
 
+[ext_resource type="Script" uid="uid://b1r6rpnw2qlr2" path="res://Level/textured/level.gd" id="1_00h1g"]
 [ext_resource type="PackedScene" uid="uid://cavsxod72qmbg" path="res://Level/textured/rooms/hallway.tscn" id="1_psvwb"]
 [ext_resource type="PackedScene" uid="uid://ca3wor62qee0i" path="res://Level/textured/rooms/entry.tscn" id="2_5utvg"]
 [ext_resource type="PackedScene" uid="uid://dj7xb1xnaqu3w" path="res://Level/textured/rooms/bathroom.tscn" id="3_u4q8p"]
@@ -9,6 +10,13 @@
 [ext_resource type="Texture2D" uid="uid://fdv42gw0m4c" path="res://Textures/wall/painted_plaster_wall_diff_4k.png" id="7_ao6ap"]
 [ext_resource type="Texture2D" uid="uid://b6rkle55j3wqy" path="res://Textures/wall/painted_plaster_wall_nor_gl_4k.png" id="8_n4vt0"]
 [ext_resource type="Texture2D" uid="uid://c728gjwd5l6ts" path="res://Textures/wall/painted_plaster_wall_rough_4k.png" id="9_1nb8w"]
+[ext_resource type="PackedScene" uid="uid://brqrd8mj4b6vg" path="res://Player/player.tscn" id="10_n4vt0"]
+[ext_resource type="Script" uid="uid://dvlyp52s1sykn" path="res://Level/block/interaction_head_tracking.gd" id="11_uo63t"]
+[ext_resource type="PackedScene" uid="uid://2nop0fxfccsf" path="res://Models/Ghost/ghost_head_tracking.tscn" id="12_00h1g"]
+[ext_resource type="Script" uid="uid://c15ssn0ip216w" path="res://Level/block/interaction_walking.gd" id="13_tdkre"]
+[ext_resource type="PackedScene" uid="uid://bv1vdkbx8obby" path="res://Models/Ghost/ghost_walking.tscn" id="14_a4loa"]
+[ext_resource type="Script" uid="uid://dli7k4c2dqm8c" path="res://Level/block/interaction_running.gd" id="15_l7kh6"]
+[ext_resource type="PackedScene" uid="uid://cw60ke8dqntmg" path="res://Models/Ghost/ghost_running.tscn" id="16_qhi8g"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_dlels"]
 size = Vector3(15, 0.1, 15)
@@ -21,7 +29,19 @@ normal_texture = ExtResource("8_n4vt0")
 uv1_triplanar = true
 uv1_world_triplanar = true
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_7fyjs"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_47s0o"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ujlye"]
+
+[sub_resource type="Environment" id="Environment_2v8bv"]
+glow_enabled = true
+glow_intensity = 0.8
+glow_bloom = 0.1
+
 [node name="LevelBlock" type="Node3D" unique_id=1596481003]
+script = ExtResource("1_00h1g")
 
 [node name="Hallway" parent="." unique_id=2091208840 instance=ExtResource("1_psvwb")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.5977421, -0.0047171116, 2.8750107)
@@ -66,3 +86,60 @@ surface_material_override/0 = SubResource("StandardMaterial3D_8q6yl")
 
 [node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=109775644]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.9963393, 2.2928762, 1.6968433)
+
+[node name="Player" parent="." unique_id=1358396764 instance=ExtResource("10_n4vt0")]
+transform = Transform3D(-0.008136108, 0, 0.9999669, 0, 1, 0, -0.9999669, 0, -0.008136108, 0, 0, 0)
+
+[node name="Interactions" type="Node3D" parent="." unique_id=2126649461]
+
+[node name="Interaction_HeadTracking" type="Area3D" parent="Interactions" unique_id=2088139248 node_paths=PackedStringArray("spawn_point") groups=["interactable"]]
+collision_layer = 2
+script = ExtResource("11_uo63t")
+ghost_scene = ExtResource("12_00h1g")
+spawn_point = NodePath("SpawnPoint")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Interactions/Interaction_HeadTracking" unique_id=1611309758]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5300899, 0.52312887, 1.9073101)
+shape = SubResource("BoxShape3D_7fyjs")
+
+[node name="SpawnPoint" type="Node3D" parent="Interactions/Interaction_HeadTracking" unique_id=881526932]
+transform = Transform3D(-0.45853662, 0, -0.8886755, 0, 1, 0, 0.8886755, 0, -0.45853662, -5.221658, -0.04763621, 0.5619333)
+
+[node name="Interaction_Walking" type="Area3D" parent="Interactions" unique_id=1528848262 node_paths=PackedStringArray("spawn_point") groups=["interactable"]]
+visible = false
+collision_layer = 2
+script = ExtResource("13_tdkre")
+ghost_scene = ExtResource("14_a4loa")
+spawn_point = NodePath("SpawnPoint")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Interactions/Interaction_Walking" unique_id=1797314762]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.4869978, 0.39513826, 7.519169)
+shape = SubResource("BoxShape3D_47s0o")
+
+[node name="SpawnPoint" type="Node3D" parent="Interactions/Interaction_Walking" unique_id=592754527]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 4.1913366, -0.04763621, 6.3908663)
+
+[node name="Interaction_Running" type="Area3D" parent="Interactions" unique_id=1308666716 node_paths=PackedStringArray("spawn_point") groups=["interactable"]]
+collision_layer = 2
+script = ExtResource("15_l7kh6")
+ghost_scene = ExtResource("16_qhi8g")
+spawn_point = NodePath("SpawnPoint")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Interactions/Interaction_Running" unique_id=1338129107]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.5519347, 1.3790492, 7.861585)
+shape = SubResource("BoxShape3D_ujlye")
+
+[node name="SpawnPoint" type="Node3D" parent="Interactions/Interaction_Running" unique_id=764281466]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1.9915814, -0.04763621, 7.589691)
+
+[node name="Ghosts" type="Node3D" parent="." unique_id=1348751500]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=868879858]
+environment = SubResource("Environment_2v8bv")
+
+[connection signal="area_entered" from="Interactions/Interaction_HeadTracking" to="Interactions/Interaction_HeadTracking" method="_on_area_entered"]
+[connection signal="body_entered" from="Interactions/Interaction_HeadTracking" to="Interactions/Interaction_HeadTracking" method="_on_body_entered"]
+[connection signal="body_entered" from="Interactions/Interaction_Walking" to="Interactions/Interaction_Walking" method="_on_body_entered"]
+[connection signal="body_exited" from="Interactions/Interaction_Walking" to="Interactions/Interaction_Walking" method="_on_body_exited"]
+[connection signal="area_entered" from="Interactions/Interaction_Running" to="Interactions/Interaction_Running" method="_on_area_entered"]
+[connection signal="body_entered" from="Interactions/Interaction_Running" to="Interactions/Interaction_Running" method="_on_body_entered"]
