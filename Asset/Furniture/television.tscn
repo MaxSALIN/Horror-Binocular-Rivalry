@@ -28,9 +28,12 @@ radius = 0.12
 height = 0.01
 is_hemisphere = true
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_fl4j6"]
+size = Vector3(0.60217285, 0.4593506, 0.46188354)
+
 [node name="Television_01_4k" unique_id=1819137091 instance=ExtResource("1_gctek")]
 
-[node name="Television_01" parent="." index="0" unique_id=818855920]
+[node name="Television_01" parent="." index="0" unique_id=1011253229]
 surface_material_override/0 = SubResource("StandardMaterial3D_yfl4c")
 
 [node name="emisive_tv" type="Node3D" parent="." index="1" unique_id=265338765]
@@ -49,3 +52,9 @@ surface_material_override/0 = SubResource("StandardMaterial3D_ftwxc")
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -0.036742263, 0.25785455, 0.18399268)
 mesh = SubResource("SphereMesh_gctek")
 surface_material_override/0 = SubResource("StandardMaterial3D_ftwxc")
+
+[node name="Area3D" type="Area3D" parent="." index="2" unique_id=1972595938]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" index="0" unique_id=1676020160]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.004699707, 0.2296753, -0.031845093)
+shape = SubResource("BoxShape3D_fl4j6")

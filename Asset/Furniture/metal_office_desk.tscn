@@ -14,31 +14,40 @@ roughness_texture = ExtResource("5_luyml")
 normal_enabled = true
 normal_texture = ExtResource("4_3ogbp")
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_fl4j6"]
+size = Vector3(2.0021973, 0.7910156, 0.94903564)
+
 [node name="metal_office_desk_4k" unique_id=1510361887 instance=ExtResource("1_t4g03")]
 
-[node name="metal_office_desk_drawer_06" parent="." index="0" unique_id=2030070955]
+[node name="metal_office_desk_drawer_06" parent="." index="0" unique_id=984611216]
 surface_material_override/0 = SubResource("StandardMaterial3D_c0g0q")
 
-[node name="metal_office_desk_tray_01" parent="." index="1" unique_id=778756879]
+[node name="metal_office_desk_tray_01" parent="." index="1" unique_id=635523831]
 surface_material_override/0 = SubResource("StandardMaterial3D_c0g0q")
 
-[node name="metal_office_desk" parent="." index="2" unique_id=779632515]
+[node name="metal_office_desk" parent="." index="2" unique_id=1490715335]
 surface_material_override/0 = SubResource("StandardMaterial3D_c0g0q")
 
-[node name="metal_office_desk_drawer_04" parent="." index="3" unique_id=857925445]
+[node name="metal_office_desk_drawer_04" parent="." index="3" unique_id=150934494]
 surface_material_override/0 = SubResource("StandardMaterial3D_c0g0q")
 
-[node name="metal_office_desk_drawer_03" parent="." index="4" unique_id=1619070264]
+[node name="metal_office_desk_drawer_03" parent="." index="4" unique_id=277329849]
 surface_material_override/0 = SubResource("StandardMaterial3D_c0g0q")
 
-[node name="metal_office_desk_drawer_05" parent="." index="5" unique_id=1250868194]
+[node name="metal_office_desk_drawer_05" parent="." index="5" unique_id=1902064049]
 surface_material_override/0 = SubResource("StandardMaterial3D_c0g0q")
 
-[node name="metal_office_desk_drawer_02" parent="." index="6" unique_id=1732635441]
+[node name="metal_office_desk_drawer_02" parent="." index="6" unique_id=1829544895]
 surface_material_override/0 = SubResource("StandardMaterial3D_c0g0q")
 
-[node name="metal_office_desk_drawer_01" parent="." index="7" unique_id=281845517]
+[node name="metal_office_desk_drawer_01" parent="." index="7" unique_id=2046087719]
 surface_material_override/0 = SubResource("StandardMaterial3D_c0g0q")
 
-[node name="metal_office_desk_tray_02" parent="." index="8" unique_id=1672307605]
+[node name="metal_office_desk_tray_02" parent="." index="8" unique_id=865709790]
 surface_material_override/0 = SubResource("StandardMaterial3D_c0g0q")
+
+[node name="Area3D" type="Area3D" parent="." index="9" unique_id=530160707]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" index="0" unique_id=1604272293]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0010986328, 0.3955078, 0.0046081543)
+shape = SubResource("BoxShape3D_fl4j6")

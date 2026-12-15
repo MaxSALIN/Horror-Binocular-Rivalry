@@ -14,19 +14,28 @@ roughness_texture = ExtResource("5_aifia")
 normal_enabled = true
 normal_texture = ExtResource("4_2msxr")
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_fl4j6"]
+size = Vector3(1.1954956, 1.183258, 0.6142845)
+
 [node name="painted_wooden_cabinet_4k" unique_id=920311662 instance=ExtResource("1_w074t")]
 
-[node name="painted_wooden_cabinet" parent="." index="0" unique_id=1917697433]
+[node name="painted_wooden_cabinet" parent="." index="0" unique_id=1592323871]
 surface_material_override/0 = SubResource("StandardMaterial3D_ga33g")
 
-[node name="painted_wooden_cabinet_door_02" parent="." index="1" unique_id=1043897516]
+[node name="painted_wooden_cabinet_door_02" parent="." index="1" unique_id=1913461962]
 surface_material_override/0 = SubResource("StandardMaterial3D_ga33g")
 
-[node name="painted_wooden_cabinet_door_01" parent="." index="2" unique_id=817364138]
+[node name="painted_wooden_cabinet_door_01" parent="." index="2" unique_id=1494973279]
 surface_material_override/0 = SubResource("StandardMaterial3D_ga33g")
 
-[node name="painted_wooden_cabinet_drawer_02" parent="." index="3" unique_id=324833861]
+[node name="painted_wooden_cabinet_drawer_02" parent="." index="3" unique_id=1810370177]
 surface_material_override/0 = SubResource("StandardMaterial3D_ga33g")
 
-[node name="painted_wooden_cabinet_drawer_01" parent="." index="4" unique_id=614811510]
+[node name="painted_wooden_cabinet_drawer_01" parent="." index="4" unique_id=377907927]
 surface_material_override/0 = SubResource("StandardMaterial3D_ga33g")
+
+[node name="Area3D" type="Area3D" parent="." index="5" unique_id=1991151265]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" index="0" unique_id=574157405]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0030212402, 0.591629, 0.02107048)
+shape = SubResource("BoxShape3D_fl4j6")

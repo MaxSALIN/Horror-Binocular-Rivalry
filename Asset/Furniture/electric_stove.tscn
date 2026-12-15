@@ -14,62 +14,71 @@ roughness_texture = ExtResource("5_yu7xn")
 normal_enabled = true
 normal_texture = ExtResource("4_dntqc")
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_fl4j6"]
+size = Vector3(0.6027832, 0.8590088, 0.94607544)
+
 [node name="electric_stove_4k" unique_id=1338325457 instance=ExtResource("1_kwj6v")]
 
-[node name="stovetop" parent="." index="0" unique_id=177406735]
+[node name="stovetop" parent="." index="0" unique_id=227953557]
 surface_material_override/0 = SubResource("StandardMaterial3D_e34f3")
 
-[node name="sheet" parent="." index="1" unique_id=2064927700]
+[node name="sheet" parent="." index="1" unique_id=395981545]
 surface_material_override/0 = SubResource("StandardMaterial3D_e34f3")
 
-[node name="hinge_bottom_attachment_left" parent="." index="2" unique_id=152102090]
+[node name="hinge_bottom_attachment_left" parent="." index="2" unique_id=1917178815]
 surface_material_override/0 = SubResource("StandardMaterial3D_e34f3")
 
-[node name="hinge_bottom_rotator_left" parent="." index="3" unique_id=15427133]
+[node name="hinge_bottom_rotator_left" parent="." index="3" unique_id=456200811]
 surface_material_override/0 = SubResource("StandardMaterial3D_e34f3")
 
-[node name="hinge_top_rotator_left" parent="." index="4" unique_id=488902904]
+[node name="hinge_top_rotator_left" parent="." index="4" unique_id=1244369428]
 surface_material_override/0 = SubResource("StandardMaterial3D_e34f3")
 
-[node name="hinge_top_attachment_left" parent="." index="5" unique_id=2121079024]
+[node name="hinge_top_attachment_left" parent="." index="5" unique_id=1860506468]
 surface_material_override/0 = SubResource("StandardMaterial3D_e34f3")
 
-[node name="grid" parent="." index="6" unique_id=355417558]
+[node name="grid" parent="." index="6" unique_id=364184064]
 surface_material_override/0 = SubResource("StandardMaterial3D_e34f3")
 
-[node name="dial_1" parent="." index="7" unique_id=1454809396]
+[node name="dial_1" parent="." index="7" unique_id=641770194]
 surface_material_override/0 = SubResource("StandardMaterial3D_e34f3")
 
-[node name="handle_bottom_attachment" parent="." index="8" unique_id=682357297]
+[node name="handle_bottom_attachment" parent="." index="8" unique_id=1227088091]
 surface_material_override/0 = SubResource("StandardMaterial3D_e34f3")
 
-[node name="door_top" parent="." index="9" unique_id=623155161]
+[node name="door_top" parent="." index="9" unique_id=1362870470]
 transform = Transform3D(0.93771935, 0.28766337, -0.19476272, 0.14905144, -0.83956957, -0.5224047, -0.3137935, 0.46083915, -0.8301572, 0, 0.35674614, 0.39125356)
 surface_material_override/0 = SubResource("StandardMaterial3D_e34f3")
 
-[node name="dial_2" parent="." index="10" unique_id=129892860]
+[node name="dial_2" parent="." index="10" unique_id=1999217731]
 surface_material_override/0 = SubResource("StandardMaterial3D_e34f3")
 
-[node name="dial_3" parent="." index="11" unique_id=159789150]
+[node name="dial_3" parent="." index="11" unique_id=1330667262]
 surface_material_override/0 = SubResource("StandardMaterial3D_e34f3")
 
-[node name="dial_4" parent="." index="12" unique_id=1501713497]
+[node name="dial_4" parent="." index="12" unique_id=297774501]
 surface_material_override/0 = SubResource("StandardMaterial3D_e34f3")
 
-[node name="dial_5" parent="." index="13" unique_id=584743125]
+[node name="dial_5" parent="." index="13" unique_id=1395982357]
 surface_material_override/0 = SubResource("StandardMaterial3D_e34f3")
 
-[node name="dial_6" parent="." index="14" unique_id=1473087345]
+[node name="dial_6" parent="." index="14" unique_id=1268788443]
 surface_material_override/0 = SubResource("StandardMaterial3D_e34f3")
 
-[node name="hinge_top_attachment_right" parent="." index="15" unique_id=1704871059]
+[node name="hinge_top_attachment_right" parent="." index="15" unique_id=1588819237]
 surface_material_override/0 = SubResource("StandardMaterial3D_e34f3")
 
-[node name="hinge_bottom_attachment_right" parent="." index="16" unique_id=1465218665]
+[node name="hinge_bottom_attachment_right" parent="." index="16" unique_id=1926918371]
 surface_material_override/0 = SubResource("StandardMaterial3D_e34f3")
 
-[node name="hinge_bottom_rotator_right" parent="." index="17" unique_id=1988312261]
+[node name="hinge_bottom_rotator_right" parent="." index="17" unique_id=68110219]
 surface_material_override/0 = SubResource("StandardMaterial3D_e34f3")
 
-[node name="hinge_top_rotator_right" parent="." index="18" unique_id=943410678]
+[node name="hinge_top_rotator_right" parent="." index="18" unique_id=1630525414]
 surface_material_override/0 = SubResource("StandardMaterial3D_e34f3")
+
+[node name="Area3D" type="Area3D" parent="." index="19" unique_id=142499337]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" index="0" unique_id=858977756]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.04699707, 0.4295044, 0.1681366)
+shape = SubResource("BoxShape3D_fl4j6")

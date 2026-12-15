@@ -14,22 +14,31 @@ roughness_texture = ExtResource("5_ebqah")
 normal_enabled = true
 normal_texture = ExtResource("4_dln3v")
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_fl4j6"]
+size = Vector3(1.329956, 0.8305664, 0.56285095)
+
 [node name="WoodenTable_03_4k" unique_id=979544830 instance=ExtResource("1_u0i57")]
 
-[node name="WoodenTable_03_drawer02" parent="." index="0" unique_id=66860068]
+[node name="WoodenTable_03_drawer02" parent="." index="0" unique_id=1926794302]
 surface_material_override/0 = SubResource("StandardMaterial3D_k7ptg")
 
-[node name="WoodenTable_03_door" parent="." index="1" unique_id=471652864]
+[node name="WoodenTable_03_door" parent="." index="1" unique_id=1219555871]
 surface_material_override/0 = SubResource("StandardMaterial3D_k7ptg")
 
-[node name="WoodenTable_03_body" parent="." index="2" unique_id=1487393914]
+[node name="WoodenTable_03_body" parent="." index="2" unique_id=408210864]
 surface_material_override/0 = SubResource("StandardMaterial3D_k7ptg")
 
-[node name="WoodenTable_03_drawer04" parent="." index="3" unique_id=240914021]
+[node name="WoodenTable_03_drawer04" parent="." index="3" unique_id=1923173859]
 surface_material_override/0 = SubResource("StandardMaterial3D_k7ptg")
 
-[node name="WoodenTable_03_drawer03" parent="." index="4" unique_id=467530814]
+[node name="WoodenTable_03_drawer03" parent="." index="4" unique_id=1711295195]
 surface_material_override/0 = SubResource("StandardMaterial3D_k7ptg")
 
-[node name="WoodenTable_03_drawer01" parent="." index="5" unique_id=611993133]
+[node name="WoodenTable_03_drawer01" parent="." index="5" unique_id=426282254]
 surface_material_override/0 = SubResource("StandardMaterial3D_k7ptg")
+
+[node name="Area3D" type="Area3D" parent="." index="6" unique_id=371394953]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" index="0" unique_id=1102546407]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0040893555, 0.4152832, 0.00025177002)
+shape = SubResource("BoxShape3D_fl4j6")

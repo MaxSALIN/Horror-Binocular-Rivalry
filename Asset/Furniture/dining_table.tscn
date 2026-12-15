@@ -17,10 +17,19 @@ roughness_texture = ExtResource("4_jprmc")
 normal_enabled = true
 normal_texture = ExtResource("3_8wlmj")
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_fl4j6"]
+size = Vector3(2.0533447, 0.7952881, 1.163208)
+
 [node name="dining_table_4k" unique_id=701206981 instance=ExtResource("1_0m0i8")]
 
-[node name="dining_table" parent="." index="0" unique_id=122686439]
+[node name="dining_table" parent="." index="0" unique_id=718688010]
 surface_material_override/0 = SubResource("StandardMaterial3D_16f5f")
 
-[node name="dining_table_cloth" parent="." index="1" unique_id=103080419]
+[node name="dining_table_cloth" parent="." index="1" unique_id=269460930]
 surface_material_override/0 = SubResource("StandardMaterial3D_3ejwx")
+
+[node name="Area3D" type="Area3D" parent="." index="2" unique_id=359307004]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" index="0" unique_id=1303208541]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0068969727, 0.39764404, -0.007873535)
+shape = SubResource("BoxShape3D_fl4j6")

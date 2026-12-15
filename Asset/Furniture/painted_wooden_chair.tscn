@@ -11,7 +11,16 @@ roughness_texture = ExtResource("4_l3buq")
 normal_enabled = true
 normal_texture = ExtResource("3_p55nn")
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_fl4j6"]
+size = Vector3(0.5697632, 1.265091, 0.66345215)
+
 [node name="painted_wooden_chair_02_4k" unique_id=639340374 instance=ExtResource("1_xu6l5")]
 
-[node name="painted_wooden_chair_02" parent="." index="0" unique_id=865221683]
+[node name="painted_wooden_chair_02" parent="." index="0" unique_id=1002410777]
 surface_material_override/0 = SubResource("StandardMaterial3D_dkg4k")
+
+[node name="Area3D" type="Area3D" parent="." index="1" unique_id=1040146789]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" index="0" unique_id=710194824]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.015472412, 0.6325455, -0.034362793)
+shape = SubResource("BoxShape3D_fl4j6")
