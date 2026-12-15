@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://wt1cisrlc7bo"]
+
+[ext_resource type="PackedScene" uid="uid://bgp66ol4mpxk3" path="res://Asset/Furniture/GothicBed_01_4k/GothicBed_01_4k.gltf" id="1_4pkbc"]
+[ext_resource type="Texture2D" uid="uid://uybcgtu6kq4" path="res://Asset/Furniture/GothicBed_01_4k/textures/GothicBed_01_diff_4k.png" id="2_2mf70"]
+[ext_resource type="Texture2D" uid="uid://dx17jj4ua03dq" path="res://Asset/Furniture/GothicBed_01_4k/textures/GothicBed_01_nor_gl_4k.png" id="3_vuxfw"]
+[ext_resource type="Texture2D" uid="uid://wymqlbfint8b" path="res://Asset/Furniture/GothicBed_01_4k/textures/GothicBed_01_roughness_4k.png" id="4_ptp85"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_a13o0"]
+albedo_texture = ExtResource("2_2mf70")
+roughness_texture = ExtResource("4_ptp85")
+normal_enabled = true
+normal_texture = ExtResource("3_vuxfw")
+
+[node name="GothicBed_01_4k" unique_id=1916293933 instance=ExtResource("1_4pkbc")]
+
+[node name="GothicBed_01" parent="." index="0" unique_id=951536286]
+surface_material_override/0 = SubResource("StandardMaterial3D_a13o0")

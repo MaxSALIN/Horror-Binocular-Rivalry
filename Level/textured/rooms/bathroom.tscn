@@ -14,6 +14,9 @@
 [ext_resource type="Texture2D" uid="uid://dgsj5fa6g3q0" path="res://Textures/worn_wood/fine_grained_wood_nor_gl_4k.png" id="12_tlmqa"]
 [ext_resource type="Texture2D" uid="uid://dg8v1gtlijae0" path="res://Textures/worn_wood/fine_grained_wood_rough_4k.png" id="13_ho0kc"]
 [ext_resource type="PackedScene" uid="uid://c8rlwjbau4ydn" path="res://Asset/Light/pull_chain_light_socket_4k.tscn" id="14_tlmqa"]
+[ext_resource type="PackedScene" uid="uid://cqayteph3bue1" path="res://Asset/Furniture/bathtub.tscn" id="15_cemjc"]
+[ext_resource type="PackedScene" uid="uid://cf6y2sw0kjs4b" path="res://Asset/Furniture/sink.tscn" id="16_snh5c"]
+[ext_resource type="PackedScene" uid="uid://d4aenggtlhpm5" path="res://Asset/Furniture/ornate_mirror.tscn" id="17_g2fs7"]
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_wtnd2"]
 size = Vector2(3.3, 3)
@@ -166,3 +169,12 @@ surface_material_override/0 = SubResource("StandardMaterial3D_qyinu")
 
 [node name="pull_chain_light_socket_4k" parent="." unique_id=115229372 instance=ExtResource("14_tlmqa")]
 transform = Transform3D(0.36487675, 0, 0.93105584, 0, 1, 0, -0.93105584, 0, 0.36487675, 0.034879223, 2.420734, 0.11088349)
+
+[node name="bathtub" parent="." unique_id=1535816785 instance=ExtResource("15_cemjc")]
+transform = Transform3D(0.9, 0, 0, 0, 0.9, 0, 0, 0, 0.9, -0.0018846989, 0, -0.798433)
+
+[node name="sink" parent="." unique_id=856413646 instance=ExtResource("16_snh5c")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 0.9, 0, -1, 0, -4.371139e-08, 0.063382745, 0.16392726, 1.2434431)
+
+[node name="ornate_mirror_01_4k" parent="." unique_id=175049385 instance=ExtResource("17_g2fs7")]
+transform = Transform3D(-0.99999994, 0, -8.742277e-08, 0, 1, 0, 8.742277e-08, 0, -0.99999994, 0.056744605, 1.6017408, 1.4807934)

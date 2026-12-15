@@ -9,6 +9,10 @@
 [ext_resource type="Texture2D" uid="uid://2ggygy4rfi0t" path="res://Textures/worn_wood/fine_grained_wood_col_4k.png" id="7_imgl8"]
 [ext_resource type="Texture2D" uid="uid://dgsj5fa6g3q0" path="res://Textures/worn_wood/fine_grained_wood_nor_gl_4k.png" id="8_p31f0"]
 [ext_resource type="Texture2D" uid="uid://dg8v1gtlijae0" path="res://Textures/worn_wood/fine_grained_wood_rough_4k.png" id="9_jb8yd"]
+[ext_resource type="PackedScene" uid="uid://be6h643whwb2a" path="res://Asset/Furniture/old_bed_frame.tscn" id="10_jb8yd"]
+[ext_resource type="PackedScene" uid="uid://d0pehpmovf1q7" path="res://Asset/Furniture/painted_wooden_nightstand.tscn" id="11_8r0ia"]
+[ext_resource type="PackedScene" uid="uid://b1bdlej7mt1uc" path="res://Asset/Light/lightbulb_led_1k.tscn" id="12_8r0ia"]
+[ext_resource type="PackedScene" uid="uid://56ntrw0hf5o7" path="res://Asset/Furniture/light_switch.tscn" id="13_ko2sb"]
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_1cpng"]
 size = Vector2(2.8, 3.3)
@@ -99,38 +103,40 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.19532752, 0, 0.10517281)
 mesh = SubResource("PlaneMesh_1cpng")
 surface_material_override/0 = SubResource("StandardMaterial3D_h80e6")
 
-[node name="cbw_1" type="MeshInstance3D" parent="." unique_id=1967105155]
+[node name="wall" type="Node3D" parent="." unique_id=357156743]
+
+[node name="cbw_1" type="MeshInstance3D" parent="wall" unique_id=1967105155]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.20095754, 1.2, -1.6390383)
 mesh = SubResource("BoxMesh_g21bd")
 surface_material_override/0 = SubResource("StandardMaterial3D_w20to")
 
-[node name="cbw_2" type="MeshInstance3D" parent="." unique_id=1836829346]
+[node name="cbw_2" type="MeshInstance3D" parent="wall" unique_id=1836829346]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.664685, 1.2, 0.11011666)
 mesh = SubResource("BoxMesh_j6ikg")
 surface_material_override/0 = SubResource("StandardMaterial3D_8vin6")
 
-[node name="cbw_3" type="MeshInstance3D" parent="." unique_id=203720541]
+[node name="cbw_3" type="MeshInstance3D" parent="wall" unique_id=203720541]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.20095754, 1.2, 1.8270891)
 mesh = SubResource("BoxMesh_g21bd")
 surface_material_override/0 = SubResource("StandardMaterial3D_ojwbh")
 
-[node name="cbw_4" type="MeshInstance3D" parent="." unique_id=1106356091]
+[node name="cbw_4" type="MeshInstance3D" parent="wall" unique_id=1106356091]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.26, 1.2, 1.182)
 mesh = SubResource("BoxMesh_7ftvd")
 surface_material_override/0 = SubResource("StandardMaterial3D_060w5")
 
-[node name="cbw_5" type="MeshInstance3D" parent="." unique_id=160735346]
+[node name="cbw_5" type="MeshInstance3D" parent="wall" unique_id=160735346]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.261544, 1.2, -1.2760266)
 mesh = SubResource("BoxMesh_7ftvd")
 surface_material_override/0 = SubResource("StandardMaterial3D_e5se7")
 
-[node name="MeshInstance3D7" type="MeshInstance3D" parent="." unique_id=602600586]
+[node name="MeshInstance3D7" type="MeshInstance3D" parent="wall" unique_id=602600586]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.2615522, 2.3096344, -0.043165684)
 mesh = SubResource("BoxMesh_x8vcl")
 surface_material_override/0 = SubResource("StandardMaterial3D_bvscl")
 
-[node name="doorframe" parent="MeshInstance3D7" unique_id=19956624 instance=ExtResource("1_ayu6k")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.03999996, -1.2664008, 0)
+[node name="doorframe" parent="." unique_id=19956624 instance=ExtResource("1_ayu6k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.3015522, 1.0432336, -0.043165684)
 
 [node name="tip_trim" type="Node3D" parent="." unique_id=2056496711]
 
@@ -180,3 +186,17 @@ surface_material_override/0 = SubResource("StandardMaterial3D_t3xnq")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.245, 0.048, -1.06)
 mesh = SubResource("BoxMesh_cak1o")
 surface_material_override/0 = SubResource("StandardMaterial3D_t3xnq")
+
+[node name="Furniture" type="Node3D" parent="." unique_id=1563389638]
+
+[node name="old_bed_frame_4k" parent="Furniture" unique_id=2002122722 instance=ExtResource("10_jb8yd")]
+transform = Transform3D(0.047516286, 0, -0.9988705, 0, 1, 0, 0.9988705, 0, 0.047516286, 0.19995004, -0.014605522, 1.2408433)
+
+[node name="painted_wooden_nightstand_4k" parent="Furniture" unique_id=161544320 instance=ExtResource("11_8r0ia")]
+transform = Transform3D(0.55805665, -0.8298028, -3.627183e-08, 0, -4.371139e-08, 1, -0.8298028, -0.55805665, -2.4393431e-08, 0.73573947, 0.22866395, -0.5631522)
+
+[node name="lightbulb_led_1k" parent="." unique_id=1769323039 instance=ExtResource("12_8r0ia")]
+transform = Transform3D(-1, 8.742278e-08, 0, -8.742278e-08, -1, 0, 0, 0, 1, 0.31001753, 2.4253676, 0.12740761)
+
+[node name="lightswitch" parent="." unique_id=346355656 instance=ExtResource("13_ko2sb")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.5856082, 1.1038375, 0.075)
