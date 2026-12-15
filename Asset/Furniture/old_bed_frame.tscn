@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://be6h643whwb2a"]
+
+[ext_resource type="PackedScene" uid="uid://b7864yrf6e433" path="res://Asset/Furniture/old_bed_frame_4k/old_bed_frame_4k.gltf" id="1_nm2fd"]
+[ext_resource type="Texture2D" uid="uid://643ry22ohyhm" path="res://Asset/Furniture/old_bed_frame_4k/textures/old_bed_frame_diff_4k.png" id="2_52nvw"]
+[ext_resource type="Texture2D" uid="uid://b1dwbnmevka5g" path="res://Asset/Furniture/old_bed_frame_4k/textures/old_bed_frame_rough_4k.png" id="3_n1gyv"]
+[ext_resource type="Texture2D" uid="uid://btspdvill4n8j" path="res://Asset/Furniture/old_bed_frame_4k/textures/old_bed_frame_nor_gl_4k.png" id="4_gkoom"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_l326g"]
+albedo_texture = ExtResource("2_52nvw")
+metallic = 1.0
+metallic_texture = ExtResource("3_n1gyv")
+roughness_texture = ExtResource("3_n1gyv")
+normal_enabled = true
+normal_texture = ExtResource("4_gkoom")
+
+[node name="old_bed_frame_4k" unique_id=2002122722 instance=ExtResource("1_nm2fd")]
+
+[node name="old_bed_frame" parent="." index="0" unique_id=1851213818]
+surface_material_override/0 = SubResource("StandardMaterial3D_l326g")

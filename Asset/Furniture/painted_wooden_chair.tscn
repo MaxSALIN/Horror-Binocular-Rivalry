@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://dkoij0f53rq7t"]
+
+[ext_resource type="PackedScene" uid="uid://dmgoklhalyo3w" path="res://Asset/Furniture/painted_wooden_chair_02_4k/painted_wooden_chair_02_4k.gltf" id="1_xu6l5"]
+[ext_resource type="Texture2D" uid="uid://40sv7xxsf2i7" path="res://Asset/Furniture/painted_wooden_chair_02_4k/textures/painted_wooden_chair_02_diff_4k.png" id="2_08ftl"]
+[ext_resource type="Texture2D" uid="uid://dmvnpoyi5ifm1" path="res://Asset/Furniture/painted_wooden_chair_02_4k/textures/painted_wooden_chair_02_nor_gl_4k.png" id="3_p55nn"]
+[ext_resource type="Texture2D" uid="uid://d3r83l5m7rtgx" path="res://Asset/Furniture/painted_wooden_chair_02_4k/textures/painted_wooden_chair_02_rough_4k.png" id="4_l3buq"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_dkg4k"]
+albedo_texture = ExtResource("2_08ftl")
+roughness_texture = ExtResource("4_l3buq")
+normal_enabled = true
+normal_texture = ExtResource("3_p55nn")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fl4j6"]
+size = Vector3(0.5697632, 1.265091, 0.66345215)
+
+[node name="painted_wooden_chair_02_4k" unique_id=639340374 instance=ExtResource("1_xu6l5")]
+
+[node name="painted_wooden_chair_02" parent="." index="0" unique_id=1002410777]
+surface_material_override/0 = SubResource("StandardMaterial3D_dkg4k")
+
+[node name="Area3D" type="Area3D" parent="." index="1" unique_id=1040146789]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" index="0" unique_id=710194824]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.015472412, 0.6325455, -0.034362793)
+shape = SubResource("BoxShape3D_fl4j6")

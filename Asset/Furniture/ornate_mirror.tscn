@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://d4aenggtlhpm5"]
+
+[ext_resource type="PackedScene" uid="uid://c3g8ccmhm0w0m" path="res://Asset/Furniture/ornate_mirror_01_4k/ornate_mirror_01_4k.gltf" id="1_7srce"]
+[ext_resource type="Texture2D" uid="uid://cdr5saaagr3xp" path="res://Asset/Furniture/ornate_mirror_01_4k/textures/ornate_mirror_01_diff_4k.png" id="2_lvi1d"]
+[ext_resource type="Texture2D" uid="uid://t5xkanq8jnls" path="res://Asset/Furniture/ornate_mirror_01_4k/textures/ornate_mirror_01_metallic_4k.png" id="3_dhf5j"]
+[ext_resource type="Texture2D" uid="uid://cs68brqqctlj5" path="res://Asset/Furniture/ornate_mirror_01_4k/textures/ornate_mirror_01_nor_gl_4k.png" id="4_uo7d6"]
+[ext_resource type="Texture2D" uid="uid://bocysdo4hd2fh" path="res://Asset/Furniture/ornate_mirror_01_4k/textures/ornate_mirror_01_roughness_4k.png" id="5_r5564"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ljngi"]
+albedo_texture = ExtResource("2_lvi1d")
+metallic = 1.0
+metallic_texture = ExtResource("3_dhf5j")
+roughness_texture = ExtResource("5_r5564")
+normal_enabled = true
+normal_texture = ExtResource("4_uo7d6")
+
+[node name="ornate_mirror_01_4k" unique_id=175049385 instance=ExtResource("1_7srce")]
+
+[node name="ornate_mirror_01" parent="." index="0" unique_id=338816335]
+surface_material_override/0 = SubResource("StandardMaterial3D_ljngi")

@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://d0pehpmovf1q7"]
+
+[ext_resource type="PackedScene" uid="uid://b16o60bh5vdd5" path="res://Asset/Furniture/painted_wooden_nightstand_4k/painted_wooden_nightstand_4k.gltf" id="1_v8hdu"]
+[ext_resource type="Texture2D" uid="uid://c7cf0alcqw1k6" path="res://Asset/Furniture/painted_wooden_nightstand_4k/textures/painted_wooden_nightstand_diff_4k.png" id="2_b2wly"]
+[ext_resource type="Texture2D" uid="uid://bims88g7f6131" path="res://Asset/Furniture/painted_wooden_nightstand_4k/textures/painted_wooden_nightstand_nor_gl_4k.png" id="3_deoqw"]
+[ext_resource type="Texture2D" uid="uid://bbki41hjb37x1" path="res://Asset/Furniture/painted_wooden_nightstand_4k/textures/painted_wooden_nightstand_rough_4k.png" id="4_7ec1t"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yyinf"]
+albedo_texture = ExtResource("2_b2wly")
+roughness_texture = ExtResource("4_7ec1t")
+normal_enabled = true
+normal_texture = ExtResource("3_deoqw")
+
+[node name="painted_wooden_nightstand_4k" unique_id=161544320 instance=ExtResource("1_v8hdu")]
+
+[node name="painted_wooden_nightstand" parent="." index="0" unique_id=717164251]
+surface_material_override/0 = SubResource("StandardMaterial3D_yyinf")
+
+[node name="painted_wooden_nightstand_drawer" parent="." index="1" unique_id=417017319]
+surface_material_override/0 = SubResource("StandardMaterial3D_yyinf")

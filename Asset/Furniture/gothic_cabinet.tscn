@@ -1,0 +1,30 @@
+[gd_scene format=3 uid="uid://co6nhgdqglv6i"]
+
+[ext_resource type="PackedScene" uid="uid://b3ok3g6mq2qln" path="res://Asset/Furniture/GothicCabinet_01_4k/GothicCabinet_01_4k.gltf" id="1_15hiw"]
+[ext_resource type="Texture2D" uid="uid://eseoa55wkjns" path="res://Asset/Furniture/GothicCabinet_01_4k/textures/GothicCabinet_01_diff_4k.png" id="2_i68jf"]
+[ext_resource type="Texture2D" uid="uid://cieadeks0n5sp" path="res://Asset/Furniture/GothicCabinet_01_4k/textures/GothicCabinet_01_metallic_4k.png" id="3_1gtmp"]
+[ext_resource type="Texture2D" uid="uid://csaw1wao65uem" path="res://Asset/Furniture/GothicCabinet_01_4k/textures/GothicCabinet_01_roughness_4k.png" id="4_48a8e"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6ivru"]
+albedo_texture = ExtResource("2_i68jf")
+metallic = 1.0
+metallic_texture = ExtResource("3_1gtmp")
+roughness_texture = ExtResource("4_48a8e")
+normal_enabled = true
+
+[node name="GothicCabinet_01_4k" unique_id=1806135408 instance=ExtResource("1_15hiw")]
+
+[node name="GothicCabinet_01_cabinet" parent="." index="0" unique_id=1698042439]
+surface_material_override/0 = SubResource("StandardMaterial3D_6ivru")
+
+[node name="GothicCabinet_01_door4" parent="." index="1" unique_id=1418659471]
+surface_material_override/0 = SubResource("StandardMaterial3D_6ivru")
+
+[node name="GothicCabinet_01_door3" parent="." index="2" unique_id=1266289138]
+surface_material_override/0 = SubResource("StandardMaterial3D_6ivru")
+
+[node name="GothicCabinet_01_door2" parent="." index="3" unique_id=2011638604]
+surface_material_override/0 = SubResource("StandardMaterial3D_6ivru")
+
+[node name="GothicCabinet_01_door1" parent="." index="4" unique_id=1537372560]
+surface_material_override/0 = SubResource("StandardMaterial3D_6ivru")

@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://mav3qtq1qvwo"]
+
+[ext_resource type="PackedScene" uid="uid://cc3wrinfb8bo4" path="res://Asset/Light/industrial_wall_sconce_4k/industrial_wall_sconce_4k.gltf" id="1_wejhg"]
+[ext_resource type="Texture2D" uid="uid://c56qvuidohm8g" path="res://Asset/Light/industrial_wall_sconce_4k/textures/industrial_wall_sconce_diff_4k.png" id="2_0jwwp"]
+[ext_resource type="Texture2D" uid="uid://i55jn77bo6df" path="res://Asset/Light/industrial_wall_sconce_4k/textures/industrial_wall_sconce_metal_4k.png" id="3_db24v"]
+[ext_resource type="Texture2D" uid="uid://cmt4r2j3t4hm5" path="res://Asset/Light/industrial_wall_sconce_4k/textures/industrial_wall_sconce_nor_gl_4k.png" id="4_x43xm"]
+[ext_resource type="Texture2D" uid="uid://dthm6uu3grx5" path="res://Asset/Light/industrial_wall_sconce_4k/textures/industrial_wall_sconce_rough_4k.png" id="5_ojwh5"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_0mtw0"]
+albedo_texture = ExtResource("2_0jwwp")
+metallic = 1.0
+metallic_texture = ExtResource("3_db24v")
+roughness_texture = ExtResource("5_ojwh5")
+normal_enabled = true
+normal_texture = ExtResource("4_x43xm")
+
+[sub_resource type="SphereMesh" id="SphereMesh_16f5f"]
+radius = 0.03
+height = 0.06
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_3ejwx"]
+transparency = 1
+emission_enabled = true
+emission = Color(1, 1, 1, 1)
+emission_energy_multiplier = 7.15
+
+[node name="industrial_wall_sconce_4k" unique_id=1047305476 instance=ExtResource("1_wejhg")]
+
+[node name="industrial_wall_sconce" parent="." index="0" unique_id=434550945]
+surface_material_override/0 = SubResource("StandardMaterial3D_0mtw0")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." index="1" unique_id=607765574]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00013874844, 0.08249511, 0.19327007)
+mesh = SubResource("SphereMesh_16f5f")
+surface_material_override/0 = SubResource("StandardMaterial3D_3ejwx")

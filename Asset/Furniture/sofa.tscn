@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://u0op3dmg0h6"]
+
+[ext_resource type="PackedScene" uid="uid://dn1jlja8y81y0" path="res://Asset/Furniture/sofa_02_4k/sofa_02_4k.gltf" id="1_577mq"]
+[ext_resource type="Texture2D" uid="uid://c1c6t6gr6nv2v" path="res://Asset/Furniture/sofa_02_4k/textures/sofa_02_diff_4k.png" id="2_lgyds"]
+[ext_resource type="Texture2D" uid="uid://bh57ffxcqim4s" path="res://Asset/Furniture/sofa_02_4k/textures/sofa_02_roughness_4k.png" id="3_sclk4"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ao6ap"]
+albedo_texture = ExtResource("2_lgyds")
+roughness_texture = ExtResource("3_sclk4")
+normal_enabled = true
+normal_texture = ExtResource("3_sclk4")
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_si0uo"]
+size = Vector3(1.8064041, 1, 0.80444336)
+
+[node name="sofa_02_4k" unique_id=1714492379 instance=ExtResource("1_577mq")]
+
+[node name="sofa_02_Base" parent="." index="0" unique_id=1529488624]
+surface_material_override/0 = SubResource("StandardMaterial3D_ao6ap")
+
+[node name="sofa_02_Seat" parent="." index="1" unique_id=1047845253]
+surface_material_override/0 = SubResource("StandardMaterial3D_ao6ap")
+
+[node name="Area3D" type="Area3D" parent="." index="2" unique_id=1470819384]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" index="0" unique_id=1168600068]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0012405515, 0.48741195, -0.058653474)
+shape = SubResource("BoxShape3D_si0uo")

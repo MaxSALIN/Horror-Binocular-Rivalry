@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://b6dwktoodykeu"]
+
+[ext_resource type="PackedScene" uid="uid://lqg0tqfgckcw" path="res://Asset/Furniture/ClassicNightstand_01_4k/ClassicNightstand_01_4k.gltf" id="1_prdce"]
+[ext_resource type="Texture2D" uid="uid://du1nfo0povw7x" path="res://Asset/Furniture/ClassicNightstand_01_4k/textures/ClassicNightstand_01_diff_4k.png" id="2_obnkf"]
+[ext_resource type="Texture2D" uid="uid://bj7kck1dkikam" path="res://Asset/Furniture/ClassicNightstand_01_4k/textures/ClassicNightstand_01_nor_gl_4k.png" id="3_f2bmy"]
+[ext_resource type="Texture2D" uid="uid://lk1o45f1jjvq" path="res://Asset/Furniture/ClassicNightstand_01_4k/textures/ClassicNightstand_01_roughness_4k.png" id="4_uitlk"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_mot43"]
+albedo_texture = ExtResource("2_obnkf")
+roughness_texture = ExtResource("4_uitlk")
+normal_enabled = true
+normal_texture = ExtResource("3_f2bmy")
+
+[node name="ClassicNightstand_01_4k" unique_id=262701713 instance=ExtResource("1_prdce")]
+
+[node name="ClassicNightstand_01" parent="." index="0" unique_id=494352222]
+surface_material_override/0 = SubResource("StandardMaterial3D_mot43")

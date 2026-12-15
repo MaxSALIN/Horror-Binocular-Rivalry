@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://56ntrw0hf5o7"]
+
+[ext_resource type="PackedScene" uid="uid://b2wd6allq2c78" path="res://Asset/Furniture/lightswitch/scene.gltf" id="1_tj7y3"]
+
+[node name="Sketchfab_Scene" unique_id=346355656 instance=ExtResource("1_tj7y3")]
+
+[node name="Sketchfab_model" parent="." index="0" unique_id=734188143]
+transform = Transform3D(0.01, 0, 0, 0, -4.3711387e-10, 0.01, 0, -0.01, -4.3711387e-10, 0, 0, 0)
