@@ -212,4 +212,4 @@ surface_material_override/0 = SubResource("StandardMaterial3D_o5ul7")
 transform = Transform3D(-1, 0, -1.509958e-07, 0, 1, 0, 1.509958e-07, 0, -1, -5.2124262e-05, 5.9604645e-08, 1.1399068)
 
 [node name="ornate_mirror_01_4k" parent="." unique_id=175049385 instance=ExtResource("10_x6yfd")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7820381, 1.4165953)
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 0, 1.7820381, 1.4165953)
