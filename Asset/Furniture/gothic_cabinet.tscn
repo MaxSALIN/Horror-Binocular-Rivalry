@@ -12,19 +12,29 @@ metallic_texture = ExtResource("3_1gtmp")
 roughness_texture = ExtResource("4_48a8e")
 normal_enabled = true
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_fl4j6"]
+size = Vector3(1.713562, 2.3770752, 1.1256886)
+
 [node name="GothicCabinet_01_4k" unique_id=1806135408 instance=ExtResource("1_15hiw")]
 
-[node name="GothicCabinet_01_cabinet" parent="." index="0" unique_id=1698042439]
+[node name="GothicCabinet_01_cabinet" parent="." index="0" unique_id=522371669]
 surface_material_override/0 = SubResource("StandardMaterial3D_6ivru")
 
-[node name="GothicCabinet_01_door4" parent="." index="1" unique_id=1418659471]
+[node name="GothicCabinet_01_door4" parent="." index="1" unique_id=1537080117]
 surface_material_override/0 = SubResource("StandardMaterial3D_6ivru")
 
-[node name="GothicCabinet_01_door3" parent="." index="2" unique_id=1266289138]
+[node name="GothicCabinet_01_door3" parent="." index="2" unique_id=903542564]
 surface_material_override/0 = SubResource("StandardMaterial3D_6ivru")
 
-[node name="GothicCabinet_01_door2" parent="." index="3" unique_id=2011638604]
+[node name="GothicCabinet_01_door2" parent="." index="3" unique_id=1426152240]
 surface_material_override/0 = SubResource("StandardMaterial3D_6ivru")
 
-[node name="GothicCabinet_01_door1" parent="." index="4" unique_id=1537372560]
+[node name="GothicCabinet_01_door1" parent="." index="4" unique_id=463985130]
 surface_material_override/0 = SubResource("StandardMaterial3D_6ivru")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." index="5" unique_id=305972943]
+collision_layer = 4
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" index="0" unique_id=1267273229]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0034484863, 1.1885376, 0.10089207)
+shape = SubResource("BoxShape3D_fl4j6")

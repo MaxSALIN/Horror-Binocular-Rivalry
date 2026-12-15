@@ -13,7 +13,17 @@ roughness_texture = ExtResource("3_n1gyv")
 normal_enabled = true
 normal_texture = ExtResource("4_gkoom")
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_fl4j6"]
+size = Vector3(0.9814453, 1.198288, 2.006897)
+
 [node name="old_bed_frame_4k" unique_id=2002122722 instance=ExtResource("1_nm2fd")]
 
-[node name="old_bed_frame" parent="." index="0" unique_id=1851213818]
+[node name="old_bed_frame" parent="." index="0" unique_id=180685331]
 surface_material_override/0 = SubResource("StandardMaterial3D_l326g")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." index="1" unique_id=2104177820]
+collision_layer = 4
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" index="0" unique_id=99417078]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.009277344, 0.599144, -0.0023498535)
+shape = SubResource("BoxShape3D_fl4j6")

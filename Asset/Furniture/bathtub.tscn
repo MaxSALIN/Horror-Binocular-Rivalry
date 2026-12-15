@@ -2,4 +2,14 @@
 
 [ext_resource type="PackedScene" uid="uid://cejpt5oxsenow" path="res://Asset/Furniture/bathtub/scene.gltf" id="1_mnoko"]
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_fl4j6"]
+size = Vector3(2.512436, 0.9503174, 0.9956665)
+
 [node name="bathtub" unique_id=1535816785 instance=ExtResource("1_mnoko")]
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." index="1" unique_id=1135636667]
+collision_layer = 4
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" index="0" unique_id=66119873]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.22057343, 0.4751587, -0.00064086914)
+shape = SubResource("BoxShape3D_fl4j6")

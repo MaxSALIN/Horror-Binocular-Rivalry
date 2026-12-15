@@ -21,8 +21,9 @@ surface_material_override/0 = SubResource("StandardMaterial3D_ao6ap")
 [node name="sofa_02_Seat" parent="." index="1" unique_id=1047845253]
 surface_material_override/0 = SubResource("StandardMaterial3D_ao6ap")
 
-[node name="Area3D" type="Area3D" parent="." index="2" unique_id=1470819384]
+[node name="StaticBody3D" type="StaticBody3D" parent="." index="2" unique_id=247799841]
+collision_layer = 4
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" index="0" unique_id=1168600068]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" index="0" unique_id=1168600068]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0012405515, 0.48741195, -0.058653474)
 shape = SubResource("BoxShape3D_si0uo")

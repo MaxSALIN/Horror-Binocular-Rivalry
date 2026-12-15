@@ -2,7 +2,17 @@
 
 [ext_resource type="PackedScene" uid="uid://b2wd6allq2c78" path="res://Asset/Furniture/lightswitch/scene.gltf" id="1_tj7y3"]
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_si0uo"]
+size = Vector3(0.14037323, 0.13868713, 0.057224274)
+
 [node name="Sketchfab_Scene" unique_id=346355656 instance=ExtResource("1_tj7y3")]
 
-[node name="Sketchfab_model" parent="." index="0" unique_id=734188143]
+[node name="Sketchfab_model" parent="." index="0" unique_id=815975848]
 transform = Transform3D(0.01, 0, 0, 0, -4.3711387e-10, 0.01, 0, -0.01, -4.3711387e-10, 0, 0, 0)
+
+[node name="Area3D" type="Area3D" parent="." index="1" unique_id=433219479 groups=["interactable"]]
+collision_layer = 4
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" index="0" unique_id=654913296]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0002861023, 9.918213e-05, 0.028547287)
+shape = SubResource("BoxShape3D_si0uo")

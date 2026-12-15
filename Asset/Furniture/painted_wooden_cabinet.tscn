@@ -34,8 +34,9 @@ surface_material_override/0 = SubResource("StandardMaterial3D_ga33g")
 [node name="painted_wooden_cabinet_drawer_01" parent="." index="4" unique_id=377907927]
 surface_material_override/0 = SubResource("StandardMaterial3D_ga33g")
 
-[node name="Area3D" type="Area3D" parent="." index="5" unique_id=1991151265]
+[node name="StaticBody3D" type="StaticBody3D" parent="." index="5" unique_id=1506218105]
+collision_layer = 4
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" index="0" unique_id=574157405]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" index="0" unique_id=574157405]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0030212402, 0.591629, 0.02107048)
 shape = SubResource("BoxShape3D_fl4j6")

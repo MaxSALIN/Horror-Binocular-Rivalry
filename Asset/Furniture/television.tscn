@@ -53,8 +53,9 @@ transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, -0.0
 mesh = SubResource("SphereMesh_gctek")
 surface_material_override/0 = SubResource("StandardMaterial3D_ftwxc")
 
-[node name="Area3D" type="Area3D" parent="." index="2" unique_id=1972595938]
+[node name="StaticBody3D" type="StaticBody3D" parent="." index="2" unique_id=1895923907]
+collision_layer = 4
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" index="0" unique_id=1676020160]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" index="0" unique_id=1676020160]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.004699707, 0.2296753, -0.031845093)
 shape = SubResource("BoxShape3D_fl4j6")

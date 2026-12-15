@@ -77,8 +77,9 @@ surface_material_override/0 = SubResource("StandardMaterial3D_e34f3")
 [node name="hinge_top_rotator_right" parent="." index="18" unique_id=1630525414]
 surface_material_override/0 = SubResource("StandardMaterial3D_e34f3")
 
-[node name="Area3D" type="Area3D" parent="." index="19" unique_id=142499337]
+[node name="StaticBody3D" type="StaticBody3D" parent="." index="19" unique_id=1474672797]
+collision_layer = 4
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" index="0" unique_id=858977756]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" index="0" unique_id=858977756]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.04699707, 0.4295044, 0.1681366)
 shape = SubResource("BoxShape3D_fl4j6")
