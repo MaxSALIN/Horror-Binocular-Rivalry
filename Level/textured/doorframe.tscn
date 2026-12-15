@@ -3,6 +3,7 @@
 [ext_resource type="Texture2D" uid="uid://2ggygy4rfi0t" path="res://Textures/worn_wood/fine_grained_wood_col_4k.png" id="1_6f7dk"]
 [ext_resource type="Texture2D" uid="uid://dgsj5fa6g3q0" path="res://Textures/worn_wood/fine_grained_wood_nor_gl_4k.png" id="2_u1oye"]
 [ext_resource type="Texture2D" uid="uid://dg8v1gtlijae0" path="res://Textures/worn_wood/fine_grained_wood_rough_4k.png" id="3_h6e3y"]
+[ext_resource type="PackedScene" uid="uid://pedt1da2hk3k" path="res://Interactions/door.tscn" id="4_u1oye"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_j3ckn"]
 size = Vector3(1.034603, 0.1, 0.22)
@@ -37,3 +38,6 @@ surface_material_override/0 = SubResource("StandardMaterial3D_1rbjg")
 transform = Transform3D(1.9106855e-15, 0, 1, -4.371139e-08, 1, 0, -1, -4.371139e-08, 1.9106855e-15, -0.0031539202, -1.0696914, -0.0036898004)
 mesh = SubResource("BoxMesh_j3ckn")
 surface_material_override/0 = SubResource("StandardMaterial3D_1rbjg")
+
+[node name="Door" parent="." unique_id=1059304420 instance=ExtResource("4_u1oye")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.012372285, 0.025888473, 0.42562944)
