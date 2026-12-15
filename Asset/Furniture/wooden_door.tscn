@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://cfiiduo57tbdx"]
+
+[ext_resource type="PackedScene" uid="uid://cnnonqplfi6jy" path="res://Asset/Furniture/wooden_door/scene.gltf" id="1_heu0n"]
+
+[node name="wooden_door" unique_id=1808658136 instance=ExtResource("1_heu0n")]

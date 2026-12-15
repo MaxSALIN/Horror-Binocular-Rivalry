@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://c2024t4ji3g2a"]
+
+[ext_resource type="PackedScene" uid="uid://cnnonqplfi6jy" path="res://Asset/Furniture/wooden_door/scene.gltf" id="1_lhql0"]
+
+[node name="wooden_door" unique_id=1808658136 instance=ExtResource("1_lhql0")]
+
+[node name="Object_3" parent="Sketchfab_model/14b59550f9d940eba8b487ab21696651_obj_cleaner_materialmerger_gles" parent_id_path=PackedInt32Array(1250147728) index="1" unique_id=1100378872]
+visible = false

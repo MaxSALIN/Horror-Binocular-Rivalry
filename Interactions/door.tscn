@@ -1,35 +1,34 @@
 [gd_scene format=3 uid="uid://pedt1da2hk3k"]
 
 [ext_resource type="Script" uid="uid://dnq7vqw1yct1v" path="res://Interactions/door.gd" id="1_ba8gm"]
+[ext_resource type="PackedScene" uid="uid://d1bu5ek3kp3o" path="res://Asset/interactable/door_frame.tscn" id="2_7uji7"]
+[ext_resource type="PackedScene" uid="uid://c2024t4ji3g2a" path="res://Asset/interactable/wooden_door.tscn" id="2_8ygpu"]
 [ext_resource type="Script" uid="uid://bgxktcbsi5miy" path="res://Interactions/door_opening.gd" id="2_v6xrn"]
 
-[sub_resource type="BoxMesh" id="BoxMesh_fl4j6"]
-size = Vector3(0.8, 2, 0.2)
-
 [sub_resource type="BoxShape3D" id="BoxShape3D_si0uo"]
-size = Vector3(0.8, 2, 0.2)
-
-[sub_resource type="CylinderMesh" id="CylinderMesh_v6xrn"]
-top_radius = 0.08
-bottom_radius = 0.08
-height = 0.35
+size = Vector3(0.89750975, 2.0526123, 0.062756345)
 
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_0phs7"]
-height = 0.35
-radius = 0.08
+height = 0.23356934
+radius = 0.087890625
 
 [node name="Door" type="Node3D" unique_id=1059304420]
 script = ExtResource("1_ba8gm")
 
 [node name="DoorObject" type="Area3D" parent="." unique_id=1949189702]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.4, 0, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36470273, 0, 0.057787985)
 collision_layer = 0
 collision_mask = 0
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="DoorObject" unique_id=1310023751]
-mesh = SubResource("BoxMesh_fl4j6")
+[node name="Sketchfab_Scene" parent="DoorObject" unique_id=1808658136 instance=ExtResource("2_7uji7")]
+transform = Transform3D(0.34, 0, 0, 0, 0.34, 0, 0, 0, 0.34, 0.051, -1.039, -0.013)
+visible = false
+
+[node name="wooden_door" parent="DoorObject" unique_id=342807871 instance=ExtResource("2_8ygpu")]
+transform = Transform3D(-0.345, 0, -3.016086e-08, 0, 0.345, 0, 3.016086e-08, 0, -0.345, 0.05052772, -1.0392374, -0.013124913)
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="DoorObject" unique_id=1680595337]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.04875487, -0.020568848, -0.016607665)
 shape = SubResource("BoxShape3D_si0uo")
 
 [node name="DoorKnob" type="Area3D" parent="DoorObject" unique_id=207552320 groups=["interactable"]]
@@ -38,10 +37,8 @@ collision_layer = 4
 collision_mask = 0
 script = ExtResource("2_v6xrn")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="DoorObject/DoorKnob" unique_id=1757428315]
-mesh = SubResource("CylinderMesh_v6xrn")
-
 [node name="CollisionShape3D" type="CollisionShape3D" parent="DoorObject/DoorKnob" unique_id=2068247283]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0888862, 0.016686996, 0.025337435)
 shape = SubResource("CylinderShape3D_0phs7")
 
 [connection signal="clicked" from="DoorObject/DoorKnob" to="." method="_on_door_knob_clicked"]
