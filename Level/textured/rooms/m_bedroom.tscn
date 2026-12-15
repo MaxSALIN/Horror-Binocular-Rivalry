@@ -145,7 +145,7 @@ mesh = SubResource("BoxMesh_yojed")
 surface_material_override/0 = SubResource("StandardMaterial3D_pi1ij")
 
 [node name="doorframe" parent="." unique_id=19956624 instance=ExtResource("1_mpx4e")]
-transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.00019087642, 1.0483223, 2.4384737)
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -0.029420383, 1.0483223, 2.4384737)
 
 [node name="top_trim" type="Node3D" parent="." unique_id=1711456085]
 
