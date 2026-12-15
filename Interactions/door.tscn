@@ -1,7 +1,6 @@
 [gd_scene format=3 uid="uid://pedt1da2hk3k"]
 
 [ext_resource type="Script" uid="uid://dnq7vqw1yct1v" path="res://Interactions/door.gd" id="1_ba8gm"]
-[ext_resource type="PackedScene" uid="uid://d1bu5ek3kp3o" path="res://Asset/interactable/door_frame.tscn" id="2_7uji7"]
 [ext_resource type="PackedScene" uid="uid://c2024t4ji3g2a" path="res://Asset/interactable/wooden_door.tscn" id="2_8ygpu"]
 [ext_resource type="Script" uid="uid://bgxktcbsi5miy" path="res://Interactions/door_opening.gd" id="2_v6xrn"]
 
@@ -15,12 +14,13 @@ radius = 0.087890625
 [node name="Door" type="Node3D" unique_id=1059304420]
 script = ExtResource("1_ba8gm")
 
-[node name="DoorObject" type="Area3D" parent="." unique_id=1949189702]
+[node name="DoorObject" type="AnimatableBody3D" parent="." unique_id=1702167895]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.36470273, 0, 0.057787985)
-collision_layer = 0
+collision_layer = 4
 collision_mask = 0
+sync_to_physics = false
 
-[node name="Sketchfab_Scene" parent="DoorObject" unique_id=1808658136 instance=ExtResource("2_7uji7")]
+[node name="Sketchfab_Scene" parent="DoorObject" unique_id=1808658136 instance=ExtResource("2_8ygpu")]
 transform = Transform3D(0.34, 0, 0, 0, 0.34, 0, 0, 0, 0.34, 0.051, -1.039, -0.013)
 visible = false
 
