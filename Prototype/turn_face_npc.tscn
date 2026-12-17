@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://4wx6hudxokhl"]
 
-[ext_resource type="Script" uid="uid://bgwgtp5ye8n7k" path="res://Models/Ghost/ghost_head_tracking.gd" id="1_5grbl"]
+[ext_resource type="Script" uid="uid://bgwgtp5ye8n7k" path="res://Models/Ghost/ghost_head_tracking.gd" id="1_8f65v"]
 
 [sub_resource type="CapsuleMesh" id="CapsuleMesh_fl4j6"]
 height = 1.8
@@ -15,14 +15,6 @@ height = 0.8
 [sub_resource type="SphereShape3D" id="SphereShape3D_b0r08"]
 radius = 0.4
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fl4j6"]
-albedo_color = Color(1, 0, 0, 1)
-
-[sub_resource type="SphereMesh" id="SphereMesh_fl4j6"]
-material = SubResource("StandardMaterial3D_fl4j6")
-radius = 0.1
-height = 0.2
-
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_si0uo"]
 albedo_color = Color(1, 0, 0, 1)
 
@@ -35,7 +27,7 @@ height = 0.2
 radius = 5.0
 
 [node name="TurnFaceNPC" type="Node3D" unique_id=340370603]
-script = ExtResource("1_5grbl")
+script = ExtResource("1_8f65v")
 
 [node name="Body" type="Area3D" parent="." unique_id=155040689]
 collision_layer = 2
@@ -54,10 +46,6 @@ mesh = SubResource("SphereMesh_jjkgn")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Body/Head" unique_id=217579987]
 shape = SubResource("SphereShape3D_b0r08")
-
-[node name="LeftEye" type="MeshInstance3D" parent="Body/Head" unique_id=243201869]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.149, 0.119, -0.293)
-mesh = SubResource("SphereMesh_fl4j6")
 
 [node name="RightEye" type="MeshInstance3D" parent="Body/Head" unique_id=2007951331]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.149, 0.119, -0.293)

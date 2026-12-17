@@ -12,7 +12,7 @@
 [ext_resource type="PackedScene" uid="uid://be6h643whwb2a" path="res://Asset/Furniture/old_bed_frame.tscn" id="10_jb8yd"]
 [ext_resource type="PackedScene" uid="uid://c2024t4ji3g2a" path="res://Asset/interactable/wooden_door.tscn" id="10_uv70n"]
 [ext_resource type="PackedScene" uid="uid://d0pehpmovf1q7" path="res://Asset/Furniture/painted_wooden_nightstand.tscn" id="11_8r0ia"]
-[ext_resource type="Script" uid="uid://bgxktcbsi5miy" path="res://Interactions/door_opening.gd" id="11_gprgf"]
+[ext_resource type="Script" uid="uid://bgxktcbsi5miy" path="res://Prototype/door_opening.gd" id="11_gprgf"]
 [ext_resource type="PackedScene" uid="uid://b1bdlej7mt1uc" path="res://Asset/Light/lightbulb_led_1k.tscn" id="12_8r0ia"]
 [ext_resource type="Script" uid="uid://d0jp13pgebnaf" path="res://Interactions/lightswitch.gd" id="15_l15eh"]
 [ext_resource type="Texture2D" uid="uid://cp4obxwbwiuho" path="res://Asset/Furniture/lightswitch/textures/Lightswitch_baseColor.png" id="16_qmce7"]

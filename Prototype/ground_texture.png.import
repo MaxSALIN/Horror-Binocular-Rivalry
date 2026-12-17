@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b12uk2snpibkl"
-path.s3tc="res://.godot/imported/ground_texture.png-d0032e0788b0db14e8ff49bc093d7a5b.s3tc.ctex"
-path.etc2="res://.godot/imported/ground_texture.png-d0032e0788b0db14e8ff49bc093d7a5b.etc2.ctex"
+path.s3tc="res://.godot/imported/ground_texture.png-fe3332626d1106cfd3affa7229b432d1.s3tc.ctex"
+path.etc2="res://.godot/imported/ground_texture.png-fe3332626d1106cfd3affa7229b432d1.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -12,8 +12,8 @@ metadata={
 
 [deps]
 
-source_file="res://Textures/ground_texture.png"
-dest_files=["res://.godot/imported/ground_texture.png-d0032e0788b0db14e8ff49bc093d7a5b.s3tc.ctex", "res://.godot/imported/ground_texture.png-d0032e0788b0db14e8ff49bc093d7a5b.etc2.ctex"]
+source_file="res://Prototype/ground_texture.png"
+dest_files=["res://.godot/imported/ground_texture.png-fe3332626d1106cfd3affa7229b432d1.s3tc.ctex", "res://.godot/imported/ground_texture.png-fe3332626d1106cfd3affa7229b432d1.etc2.ctex"]
 
 [params]
 

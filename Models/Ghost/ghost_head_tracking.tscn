@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bgwgtp5ye8n7k" path="res://Models/Ghost/ghost_head_tracking.gd" id="1_u0e5u"]
 [ext_resource type="Shader" uid="uid://bux7mwo4p6w7k" path="res://BinoRival/rivalry.gdshader" id="2_u0e5u"]
-[ext_resource type="Script" uid="uid://7lberxklnsct" path="res://BinoRival/color_select_advanced.gd" id="3_cr8yf"]
+[ext_resource type="Script" uid="uid://7lberxklnsct" path="res://BinoRival/color_select.gd" id="3_cr8yf"]
 [ext_resource type="Texture2D" uid="uid://dxp2wegpa33vn" path="res://Models/Ghost/NexoITCH2_Nexo_Texture.png" id="3_km0mu"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_u0e5u"]
@@ -6219,6 +6219,7 @@ bone_idx = 265
 target_position = Vector3(0, 0, 5)
 collision_mask = 5
 collide_with_areas = true
+debug_shape_custom_color = Color(1, 0, 0, 1)
 
 [node name="LookAtModifier3D" type="LookAtModifier3D" parent="NexoITCH/char_grp/rig/Skeleton3D" unique_id=474569935]
 transform = Transform3D(1, -2.220446e-15, 6.357608e-08, -2.220446e-15, 1, 0, -6.3571534e-08, -1.9411755e-22, 1, -1.4267105e-12, 0, -3.7252903e-08)
@@ -6233,7 +6234,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5, 0)
 shape = SubResource("CapsuleShape3D_u0e5u")
 
 [node name="DetectionArea" type="Area3D" parent="." unique_id=1093549724]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.9903316, 0)
+transform = Transform3D(0.65, 0, 0, 0, 0.65, 0, 0, 0, 0.65, 0, 3.9903316, 0)
 collision_layer = 0
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="DetectionArea" unique_id=993114702]

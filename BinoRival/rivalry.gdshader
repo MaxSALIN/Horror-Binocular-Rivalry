@@ -9,7 +9,6 @@ void vertex() {
 
 }
 
-
 void fragment() {
 
     if (VIEW_INDEX == VIEW_MONO_LEFT) {

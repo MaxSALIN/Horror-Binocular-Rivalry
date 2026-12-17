@@ -1,3 +1,4 @@
+
 @tool
 extends MeshInstance3D
 
@@ -24,7 +25,7 @@ var color_direction: float = 45.0:
 		update_shader_colors()
 
 
-@export var right_color: Color
+var right_color: Color
 
 
 func _ready() -> void:
@@ -33,12 +34,6 @@ func _ready() -> void:
 
 func update_shader_colors() -> void:
 	calculate_second_color()
-
-	if mesh == null:
-		return
-
-	if mesh.get_surface_count() == 0:
-		return
 
 	var mat = get_active_material(0) as ShaderMaterial
 

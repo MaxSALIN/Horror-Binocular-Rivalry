@@ -1,11 +1,12 @@
 extends CharacterBody3D
 
-@export var translation_speed: float = 1.5
+@export var translation_speed: float = 1.25
 
 # References
 @onready var camera: XRCamera3D = $XROrigin3D/XRCamera3D
 @onready var right_hand: Hand = $XROrigin3D/RightHand
 @onready var left_hand: Hand = $XROrigin3D/LeftHand
+@onready var collision_shape: CollisionShape3D = $CollisionShape3D
 
 # Snap rotation
 @export var snap_angle: float = 15.0
@@ -15,6 +16,8 @@ var rotation_timer: float = 0.0
 
 
 func _physics_process(delta: float) -> void:
+
+	update_hitbox()
 
 	# -------------------------
 	# MOVEMENT - LEFT HAND
@@ -59,3 +62,13 @@ func _physics_process(delta: float) -> void:
 	# -------------------------
 
 	move_and_slide()
+
+
+func update_hitbox() -> void:
+
+	# Position de la caméra dans le repère du joueur
+	var camera_local = to_local(camera.global_position)
+
+	# La hitbox suit horizontalement la caméra
+	collision_shape.position.x = camera_local.x
+	collision_shape.position.z = camera_local.z

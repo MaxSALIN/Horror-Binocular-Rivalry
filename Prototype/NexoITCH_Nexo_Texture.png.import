@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://erstdrome6l4"
-path.s3tc="res://.godot/imported/NexoITCH_Nexo_Texture.png-14ca3d656c4ae6b2efd707f7b8b7d177.s3tc.ctex"
-path.etc2="res://.godot/imported/NexoITCH_Nexo_Texture.png-14ca3d656c4ae6b2efd707f7b8b7d177.etc2.ctex"
+path.s3tc="res://.godot/imported/NexoITCH_Nexo_Texture.png-c9868a7ad2180bd201c84e81000eebe5.s3tc.ctex"
+path.etc2="res://.godot/imported/NexoITCH_Nexo_Texture.png-c9868a7ad2180bd201c84e81000eebe5.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -15,8 +15,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://Models/Ghost/NexoITCH_Nexo_Texture.png"
-dest_files=["res://.godot/imported/NexoITCH_Nexo_Texture.png-14ca3d656c4ae6b2efd707f7b8b7d177.s3tc.ctex", "res://.godot/imported/NexoITCH_Nexo_Texture.png-14ca3d656c4ae6b2efd707f7b8b7d177.etc2.ctex"]
+source_file="res://Prototype/NexoITCH_Nexo_Texture.png"
+dest_files=["res://.godot/imported/NexoITCH_Nexo_Texture.png-c9868a7ad2180bd201c84e81000eebe5.s3tc.ctex", "res://.godot/imported/NexoITCH_Nexo_Texture.png-c9868a7ad2180bd201c84e81000eebe5.etc2.ctex"]
 
 [params]
 

@@ -20,6 +20,8 @@ func _ready() -> void:
 	animation_player.play("Idle")
 	look_modifier.influence = 0.0
 	look_speed = 1.5
+	
+	
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
@@ -29,17 +31,34 @@ func _physics_process(delta: float) -> void:
 		look_modifier.target_node = look_modifier.get_path_to(cam)
 	
 		look_modifier.influence = move_toward(look_modifier.influence, 1.0, delta * look_speed)
+		
+		await get_tree().create_timer(5.0).timeout
+		queue_free()
 	else:
 		look_modifier.influence = move_toward(look_modifier.influence, 0.0, delta * look_speed)
 		
 		
+
 func has_line_of_sight(target: Node3D) -> bool:
-	ray.target_position = ray.to_local(target.global_position)
+
+	var cam = target.get_node("XROrigin3D/XRCamera3D")
+
+	# Position de la caméra dans le repère local du RayCast
+	var local_target = ray.to_local(cam.global_position)
+
+	ray.target_position = local_target
+
 	ray.force_raycast_update()
-	
+
 	if ray.is_colliding():
-		return ray.get_collider() == target
+		var collider = ray.get_collider()
+
+		print("Collision avec : ", collider.name)
+
+		return collider == target
+
 	return false
+
 
 
 func _on_detection_area_body_entered(body: Node3D) -> void:

@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="TestEnvironment-Manipulation"
+config/name="Horror_Binocular_Rivalry"
 run/main_scene="uid://cmi2fe51pnf0m"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"

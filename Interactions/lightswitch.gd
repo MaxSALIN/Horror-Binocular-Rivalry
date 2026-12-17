@@ -7,9 +7,22 @@ signal switch_toggled(is_on: bool)
 @export var press_angle: float = 15.0
 @export var button: Node3D
 
+@export_group("Lights")
+@export var light_on: Node3D
+@export var light_off: Node3D
+
 var can_trigger_signal: bool = true
 var tween: Tween
+var already_used: bool = false
 var initial_rotation: Vector3
+
+func update_lights() -> void:
+	if not already_used:
+		if light_on:
+			light_on.visible = opened
+
+		if light_off:
+			light_off.visible = not opened
 
 
 func _ready() -> void:
@@ -45,6 +58,10 @@ func interact() -> void:
 		target_rotation,
 		0.15
 	).set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_IN_OUT)
+
+	update_lights()
+	already_used = true 
+
 
 	switch_toggled.emit(opened)
 

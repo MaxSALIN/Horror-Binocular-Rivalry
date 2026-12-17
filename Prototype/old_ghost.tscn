@@ -1,8 +1,8 @@
 [gd_scene format=3 uid="uid://copq5h4iin7nt"]
 
-[ext_resource type="PackedScene" uid="uid://db43sq6x28d6h" path="res://Models/Ghost/NexoITCH.glb" id="1_hiklg"]
+[ext_resource type="PackedScene" uid="uid://db43sq6x28d6h" path="res://Prototype/NexoITCH.glb" id="1_hiklg"]
 [ext_resource type="Shader" uid="uid://bux7mwo4p6w7k" path="res://BinoRival/rivalry.gdshader" id="2_hbk22"]
-[ext_resource type="Script" uid="uid://7lberxklnsct" path="res://BinoRival/color_select_advanced.gd" id="3_oatwp"]
+[ext_resource type="Script" uid="uid://7lberxklnsct" path="res://BinoRival/color_select.gd" id="3_oatwp"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_tl2pb"]
 render_priority = 0

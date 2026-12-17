@@ -33,7 +33,7 @@
 [ext_resource type="Texture2D" uid="uid://c7koo5lme6mkb" path="res://Textures/floor/dark_wooden_planks_rough_4k.png" id="24_734oi"]
 [ext_resource type="Script" uid="uid://dnq7vqw1yct1v" path="res://Interactions/door.gd" id="25_k3exi"]
 [ext_resource type="PackedScene" uid="uid://c2024t4ji3g2a" path="res://Asset/interactable/wooden_door.tscn" id="26_u2wkh"]
-[ext_resource type="Script" uid="uid://bgxktcbsi5miy" path="res://Interactions/door_opening.gd" id="27_5tr1g"]
+[ext_resource type="Script" uid="uid://bgxktcbsi5miy" path="res://Prototype/door_opening.gd" id="27_5tr1g"]
 [ext_resource type="PackedScene" uid="uid://be6h643whwb2a" path="res://Asset/Furniture/old_bed_frame.tscn" id="28_lpllv"]
 [ext_resource type="PackedScene" uid="uid://d0pehpmovf1q7" path="res://Asset/Furniture/painted_wooden_nightstand.tscn" id="29_cphwf"]
 [ext_resource type="PackedScene" uid="uid://b1bdlej7mt1uc" path="res://Asset/Light/lightbulb_led_1k.tscn" id="30_7cs40"]
@@ -344,8 +344,6 @@ uv1_world_triplanar = true
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_7fyjs"]
 
-[sub_resource type="BoxShape3D" id="BoxShape3D_47s0o"]
-
 [sub_resource type="BoxShape3D" id="BoxShape3D_ujlye"]
 
 [sub_resource type="Environment" id="Environment_2v8bv"]
@@ -649,10 +647,6 @@ collision_layer = 4
 collision_mask = 0
 sync_to_physics = false
 
-[node name="Sketchfab_Scene" parent="c_bedroom/doorframe/Door/DoorObject" unique_id=1808658136 instance=ExtResource("26_u2wkh")]
-transform = Transform3D(0.34, 0, 0, 0, 0.34, 0, 0, 0, 0.34, 0.051, -1.039, -0.013)
-visible = false
-
 [node name="wooden_door" parent="c_bedroom/doorframe/Door/DoorObject" unique_id=342807871 instance=ExtResource("26_u2wkh")]
 transform = Transform3D(-0.345, 0, -3.016086e-08, 0, 0.345, 0, 3.016086e-08, 0, -0.345, 0.05052772, -1.0392374, -0.013124913)
 
@@ -730,16 +724,18 @@ transform = Transform3D(0.55805665, -0.8298028, -3.627183e-08, 0, -4.371139e-08,
 [node name="lightbulb_led_1k" parent="c_bedroom" unique_id=1769323039 instance=ExtResource("30_7cs40")]
 transform = Transform3D(-1, 8.742278e-08, 0, -8.742278e-08, -1, 0, 0, 0, 1, 0.31001753, 2.4253676, 0.12740761)
 
-[node name="lightswitch" type="Node3D" parent="c_bedroom" unique_id=346355656 node_paths=PackedStringArray("button")]
+[node name="lightswitch" type="Node3D" parent="c_bedroom" unique_id=346355656 node_paths=PackedStringArray("button", "light_on", "light_off")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.5856082, 1.1038375, 0.075)
 script = ExtResource("31_nxn7c")
 button = NodePath("Sketchfab_model/root/GLTF_SceneRootNode/LightswitchButton_1")
+light_on = NodePath("../../AreaLight3D2")
+light_off = NodePath("../../Hallway/SpotLight3D3")
 
 [node name="AnimatableBody3D" type="AnimatableBody3D" parent="c_bedroom/lightswitch" unique_id=1055121265]
 collision_layer = 4
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="c_bedroom/lightswitch/AnimatableBody3D" unique_id=654913296]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0014753491, -0.011190414, -0.051843047)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0014753342, -0.011190414, -0.014708042)
 shape = SubResource("BoxShape3D_qyh38")
 
 [node name="Sketchfab_model" type="Node3D" parent="c_bedroom/lightswitch" unique_id=837646479]
@@ -766,7 +762,7 @@ mesh = SubResource("BoxMesh_rhx8k")
 surface_material_override/0 = SubResource("StandardMaterial3D_8q6yl")
 
 [node name="Player" parent="." unique_id=1358396764 instance=ExtResource("10_n4vt0")]
-transform = Transform3D(-0.008136108, 0, 0.9999669, 0, 1, 0, -0.9999669, 0, -0.008136108, 0, 0, 0)
+transform = Transform3D(-0.008136108, 0, 0.9999669, 0, 1, 0, -0.9999669, 0, -0.008136108, 0, 0, -0.10792464)
 
 [node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=734400523]
 transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -3.995937, 2.3204322, 1.6993076)
@@ -794,18 +790,17 @@ shape = SubResource("BoxShape3D_7fyjs")
 transform = Transform3D(-0.45853662, 0, -0.8886755, 0, 1, 0, 0.8886755, 0, -0.45853662, -5.221658, -0.04763621, 0.5619333)
 
 [node name="Interaction_Walking" type="Area3D" parent="Interactions" unique_id=1528848262 node_paths=PackedStringArray("spawn_point") groups=["interactable"]]
-visible = false
 collision_layer = 2
 script = ExtResource("13_tdkre")
 ghost_scene = ExtResource("14_a4loa")
 spawn_point = NodePath("SpawnPoint")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="Interactions/Interaction_Walking" unique_id=1797314762]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.4869978, 0.39513826, 7.519169)
-shape = SubResource("BoxShape3D_47s0o")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Interactions/Interaction_Walking" unique_id=600153008]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.79255205, 0.52312887, 7.59242)
+shape = SubResource("BoxShape3D_7fyjs")
 
 [node name="SpawnPoint" type="Node3D" parent="Interactions/Interaction_Walking" unique_id=592754527]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 4.1913366, -0.04763621, 6.3908663)
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 4.8440766, -0.04763621, 6.3908663)
 
 [node name="Interaction_Running" type="Area3D" parent="Interactions" unique_id=1308666716 node_paths=PackedStringArray("spawn_point", "light_switch") groups=["interactable"]]
 collision_layer = 2
@@ -815,7 +810,7 @@ spawn_point = NodePath("SpawnPoint")
 light_switch = NodePath("../../c_bedroom/lightswitch")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Interactions/Interaction_Running" unique_id=1338129107]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.5519347, 1.3790492, 7.861585)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.3066773, 1.3790492, 7.861585)
 shape = SubResource("BoxShape3D_ujlye")
 
 [node name="SpawnPoint" type="Node3D" parent="Interactions/Interaction_Running" unique_id=764281466]
@@ -841,6 +836,23 @@ area_range = 1.872
 area_size = Vector2(0.6740551, 0.8507986)
 
 [node name="SpotLight3D" type="SpotLight3D" parent="AreaLight3D" unique_id=2114228011]
+transform = Transform3D(0.8991482, 0.33634913, -0.28000256, -0.3254519, 0.94163644, 0.0860316, 0.29259744, 0.0137722, 0.95613647, -0.42422175, 0.12172985, 0.29304123)
+light_color = Color(0.94509804, 0.22352941, 0.1764706, 1)
+light_specular = 16.0
+spot_range = 12.221078
+spot_attenuation = 5.23
+spot_angle = 40.938847
+spot_angle_attenuation = 0.8408964
+
+[node name="AreaLight3D2" type="AreaLight3D" parent="." unique_id=1158450285]
+transform = Transform3D(-0.6691306, -7.296002e-08, -0.7431448, -0.7431448, -3.2483893e-08, 0.6691306, -7.296002e-08, 1, -3.2483893e-08, -1.9663861, 2.2489536, 7.457203)
+visible = false
+light_color = Color(0.94509804, 0.22352941, 0.1764706, 1)
+light_energy = 0.25
+area_range = 1.872
+area_size = Vector2(0.6740551, 0.8507986)
+
+[node name="SpotLight3D" type="SpotLight3D" parent="AreaLight3D2" unique_id=1641672771]
 transform = Transform3D(0.8991482, 0.33634913, -0.28000256, -0.3254519, 0.94163644, 0.0860316, 0.29259744, 0.0137722, 0.95613647, -0.42422175, 0.12172985, 0.29304123)
 light_color = Color(0.94509804, 0.22352941, 0.1764706, 1)
 light_specular = 16.0

@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://mppbs8hy46un" path="res://Models/Ghost/ghost_walking.gd" id="1_mn8b7"]
 [ext_resource type="Shader" uid="uid://bux7mwo4p6w7k" path="res://BinoRival/rivalry.gdshader" id="2_mn8b7"]
-[ext_resource type="Script" uid="uid://7lberxklnsct" path="res://BinoRival/color_select_advanced.gd" id="3_alqd0"]
+[ext_resource type="Script" uid="uid://7lberxklnsct" path="res://BinoRival/color_select.gd" id="3_alqd0"]
 [ext_resource type="Texture2D" uid="uid://dxp2wegpa33vn" path="res://Models/Ghost/NexoITCH2_Nexo_Texture.png" id="3_mn8b7"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_mn8b7"]
@@ -6220,7 +6220,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 5, 0)
 shape = SubResource("CapsuleShape3D_2n1ei")
 
 [node name="DetectionArea" type="Area3D" parent="." unique_id=960005786]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.9903316, 0)
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 0, 3.9903316, 0)
 collision_layer = 0
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="DetectionArea" unique_id=1329643015]

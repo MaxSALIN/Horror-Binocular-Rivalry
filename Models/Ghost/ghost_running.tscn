@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://dmkf24rmil5un" path="res://Models/Ghost/ghost_running.gd" id="1_8fy8i"]
 [ext_resource type="Texture2D" uid="uid://dxp2wegpa33vn" path="res://Models/Ghost/NexoITCH2_Nexo_Texture.png" id="2_tcbls"]
 [ext_resource type="Shader" uid="uid://bux7mwo4p6w7k" path="res://BinoRival/rivalry.gdshader" id="3_oj55o"]
-[ext_resource type="Script" uid="uid://7lberxklnsct" path="res://BinoRival/color_select_advanced.gd" id="4_f4wjn"]
+[ext_resource type="Script" uid="uid://7lberxklnsct" path="res://BinoRival/color_select.gd" id="4_f4wjn"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_sjjsu"]
 render_priority = 0
