@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dj7xb1xnaqu3w"]
 
-[ext_resource type="PackedScene" uid="uid://di2uanr4x458e" path="res://Level/textured/doorframe.tscn" id="1_hjpek"]
+[ext_resource type="PackedScene" uid="uid://di2uanr4x458e" path="res://Level/Textured/doorframe.tscn" id="1_hjpek"]
 [ext_resource type="Texture2D" uid="uid://r8jhfqwikhwt" path="res://Textures/interior_tiles/interior_tiles_diff_4k.png" id="1_nmhof"]
 [ext_resource type="Texture2D" uid="uid://cd13clmd4ow5c" path="res://Textures/interior_tiles/interior_tiles_nor_gl_4k.png" id="2_3yobd"]
 [ext_resource type="Texture2D" uid="uid://fdv42gw0m4c" path="res://Textures/wall/painted_plaster_wall_diff_4k.png" id="2_cua5g"]

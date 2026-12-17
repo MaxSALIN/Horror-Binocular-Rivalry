@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cnti32blicmg8"]
 
-[ext_resource type="PackedScene" uid="uid://c1r6u8emhjds0" path="res://Level/block/doorframe.tscn" id="1_1aud6"]
+[ext_resource type="PackedScene" uid="uid://c1r6u8emhjds0" path="res://Level/Block/doorframe.tscn" id="1_1aud6"]
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_mj355"]
 size = Vector2(4.5, 4.8)

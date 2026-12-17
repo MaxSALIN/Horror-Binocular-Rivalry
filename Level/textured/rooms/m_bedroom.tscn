@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://bho1f0psrw4hk"]
 
 [ext_resource type="Texture2D" uid="uid://cvn4m6ho7ekpq" path="res://Textures/floor/dark_wooden_planks_diff_4k.png" id="1_f57y8"]
-[ext_resource type="PackedScene" uid="uid://di2uanr4x458e" path="res://Level/textured/doorframe.tscn" id="1_mpx4e"]
+[ext_resource type="PackedScene" uid="uid://di2uanr4x458e" path="res://Level/Textured/doorframe.tscn" id="1_mpx4e"]
 [ext_resource type="Texture2D" uid="uid://06nxu0xhqg2q" path="res://Textures/floor/dark_wooden_planks_nor_gl_4k.png" id="2_pie33"]
 [ext_resource type="Texture2D" uid="uid://c7koo5lme6mkb" path="res://Textures/floor/dark_wooden_planks_rough_4k.png" id="3_e5se7"]
 [ext_resource type="Texture2D" uid="uid://fdv42gw0m4c" path="res://Textures/wall/painted_plaster_wall_diff_4k.png" id="4_pie33"]
