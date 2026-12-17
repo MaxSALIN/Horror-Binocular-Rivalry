@@ -2,7 +2,6 @@
 
 [ext_resource type="Script" uid="uid://d1uw0wo7143kf" path="res://Prototype/Scenes/test_environment.gd" id="1_k0r8c"]
 [ext_resource type="Texture2D" uid="uid://b12uk2snpibkl" path="res://Prototype/ground_texture.png" id="2_ncdvc"]
-[ext_resource type="Script" path="res://Interactions/start_button.gd" id="3_k0r8c"]
 [ext_resource type="PackedScene" uid="uid://cs84qhhybe7i2" path="res://XR/xr_origin_3d.tscn" id="4_2tmqo"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2nlyf"]
@@ -42,7 +41,6 @@ transform = Transform3D(1, 0, 0, 0, 0.38211903, 0.9241131, 0, -0.9241131, 0.3821
 transform = Transform3D(1, 0, 0, 0, -0.25001845, -0.9682411, 0, 0.9682411, -0.25001845, 0.079277515, 1.610867, -9.336124)
 collision_layer = 4
 collision_mask = 0
-script = ExtResource("3_k0r8c")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="StartButton" unique_id=1856423078]
 transform = Transform3D(1, 0, 0, 0, 0.9988214, 0.04853885, 0, -0.04853885, 0.9988214, 0, 0, 0)
@@ -59,5 +57,3 @@ font_size = 40
 outline_size = 0
 
 [node name="XROrigin3D" parent="." unique_id=1938383279 instance=ExtResource("4_2tmqo")]
-
-[connection signal="clicked" from="StartButton" to="." method="_on_start_button_clicked"]

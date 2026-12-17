@@ -58,7 +58,7 @@ To run and experience the project, the following software and hardware are recom
 - **XR Runtime** – A compatible OpenXR runtime must be installed and configured on your computer.
 
 ### Hardware
-- **VR Headset** – An OpenXR-compatible VR headset is required to experience the project in virtual reality. The HMD used was Meta Quest 3 (260YC5ZG5B08DX, purple dot)
+- **VR Headset** – An OpenXR-compatible VR headset is required to experience the project in virtual reality. The HMD used was Meta Quest 3 (260YC5ZG5B08DX, purple dot).
 - **Computer** – A computer capable of running Godot and rendering a 3D environment in VR.
 
 ## How to Run
