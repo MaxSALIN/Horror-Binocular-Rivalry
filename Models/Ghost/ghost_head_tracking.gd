@@ -53,7 +53,7 @@ func has_line_of_sight(target: Node3D) -> bool:
 	if ray.is_colliding():
 		var collider = ray.get_collider()
 
-		print("Collision avec : ", collider.name)
+		#print("Collision avec : ", collider.name)
 
 		return collider == target
 
